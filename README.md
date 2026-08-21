@@ -21,6 +21,7 @@ Dark purple + violet theme. Covers Apple support (Mac, iPhone, iPad), PC repair 
 
 ## ✨ Features
 
+- **MPG Analyst** — quick miles/gallons calculator, fill-up log with tank-by-tank MPG, cost-per-mile, spend totals, trend insight, and a local chart (saved in the browser)
 - **Three full-page service experiences** — each with its own font, color palette, and layout
 - **Smart booking flow** — selecting a package pre-fills and locks the contact form so customers can't accidentally book the wrong service
 - **Live review system** — customers leave reviews that render instantly with color-coded cards (green = lawn, blue = auto, purple = tech)
@@ -82,17 +83,18 @@ Output goes to the `dist/` folder — ready to drag onto Netlify.
 ## 📁 Project Structure
 
 ```
-neighbourhood-pro/
+autodetailing/
 ├── index.html              # App entry point
 ├── vite.config.js          # Vite configuration
 ├── package.json
+├── scripts/
+│   └── test-mpg.mjs        # MPG calculation unit checks
 └── src/
     ├── main.jsx            # React root mount
-    └── App.jsx             # Full application (single-file architecture)
-        ├── YardPage        # Yard maintenance full-page component
-        ├── AutoPage        # Auto detailing full-page component
-        ├── TechPage        # Tech help full-page component
-        └── App (default)   # Main shell: Home, Services, Gallery, Reviews, Contact
+    ├── App.jsx             # MPG Analyst UI
+    ├── App.css
+    ├── index.css
+    └── mpg.js              # Fill-up analysis helpers
 ```
 
 ---
