@@ -1,5 +1,6 @@
 import { useEffect, useId, useState } from 'react'
 import './App.css'
+import Strategy from './Strategy.jsx'
 import {
   analyzeFillUps,
   calcSimpleMpg,
@@ -76,6 +77,7 @@ function HeroVisual() {
 }
 
 export default function App() {
+  const [view, setView] = useState('strategy')
   const [miles, setMiles] = useState('')
   const [gallons, setGallons] = useState('')
   const [fillUps, setFillUps] = useState([])
@@ -174,21 +176,45 @@ export default function App() {
   return (
     <div className="shell">
       <header className="topbar">
-        <a className="brand" href="#top">
-          <span className="brand-name">Haywood &amp; Sons</span>
-          <span className="brand-sub">Car Care · MPG Analyst</span>
+        <a
+          className="brand"
+          href="#top"
+          onClick={(e) => {
+            e.preventDefault()
+            setView('strategy')
+          }}
+        >
+          <span className="brand-name">MarketPlace Global</span>
+          <span className="brand-sub">ISR Tools · Strategy + MPG Analyst</span>
         </a>
-        <a className="phone" href="tel:2086401855">
-          (208) 640-1855
-        </a>
+        <nav className="top-nav" aria-label="Primary">
+          <button
+            type="button"
+            className={`nav-link ${view === 'strategy' ? 'active' : ''}`}
+            onClick={() => setView('strategy')}
+          >
+            Strategy
+          </button>
+          <button
+            type="button"
+            className={`nav-link ${view === 'analyst' ? 'active' : ''}`}
+            onClick={() => setView('analyst')}
+          >
+            MPG Analyst
+          </button>
+        </nav>
       </header>
 
+      {view === 'strategy' ? <Strategy onOpenAnalyst={() => setView('analyst')} /> : null}
+
+      {view === 'analyst' ? (
+        <>
       <section className="hero" id="top">
         <HeroVisual />
         <div className="hero-content">
           <h1>MPG Analyst</h1>
           <p>
-            Log fill-ups, read tank-by-tank efficiency, and see what every mile really costs at the pump.
+            Log fill-ups for X-Caps demos—tank-by-tank efficiency and what every mile costs at the pump.
           </p>
           <div className="cta-row">
             <a className="btn btn-primary" href="#calculator">
@@ -409,9 +435,13 @@ export default function App() {
       </section>
 
       <footer className="footer">
-        <span>Haywood &amp; Sons · MPG Analyst</span>
-        <a href="tel:2086401855">(208) 640-1855</a>
+        <span>MarketPlace Global · X-Caps fill-up log</span>
+        <button type="button" className="nav-link" onClick={() => setView('strategy')}>
+          Back to strategy
+        </button>
       </footer>
+        </>
+      ) : null}
     </div>
   )
 }

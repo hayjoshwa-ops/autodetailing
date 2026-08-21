@@ -1,8 +1,10 @@
 # MPG / MarketPlace Global documents
 
-Public PDFs mirrored from marketplaceglobal.com / mpgxtreme.com CDN links.
+## Strategy
 
-## Public (`docs/public/`)
+See **[strategy/mpg-build-strategy.md](./strategy/mpg-build-strategy.md)** for the product + trend build playbook (also viewable in the app under **Strategy**).
+
+## Public PDFs (`docs/public/`)
 
 | File | Source |
 |------|--------|
