@@ -15,6 +15,10 @@ See **[strategy/mpg-build-strategy.md](./strategy/mpg-build-strategy.md)** for t
 | `mpgxtreme-isr-agreement.pdf` | Legacy MPGXtreme ISR Agreement |
 | `mpgxtreme-policies-procedures.pdf` | Legacy MPGXtreme Policies & Procedures |
 
-## Back office (not yet downloaded)
+## Back office (`docs/backoffice/category-10478/`)
 
-Category `10478` on `https://office2.mpgxtreme.com/app.html#/DocumentsAndMedia?category=10478` requires ISR login. Add `MPGXTREME_USERNAME` / `MPGXTREME_PASSWORD` secrets to pull that library.
+Downloaded **Product Resources** (category `10478`) PDFs from the ISR Documents & Media library (pHix, VeraCell, Emulin5, NZ Fulvic, pHit, Pro-Active Greens, Core Immunity).
+
+See `docs/backoffice/category-10478/README.md` for the file list.
+
+
