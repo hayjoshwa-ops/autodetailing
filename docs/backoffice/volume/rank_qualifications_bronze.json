@@ -1,0 +1,55 @@
+{
+  "Data": {
+    "CustomerID": 34652,
+    "RankID": 10,
+    "RankDescription": "Bronze",
+    "PayeeQualificationLegs": [
+      [
+        {
+          "QualificationDescription": "ISR",
+          "Required": "1",
+          "Actual": "0",
+          "Qualifies": false,
+          "Completed": 0.0,
+          "Score": 0.0,
+          "IsBool": true,
+          "RankOptionID": "RankOption_10_1_1"
+        },
+        {
+          "QualificationDescription": "Commission Active ISR (Current Month)",
+          "Required": "1",
+          "Actual": "0",
+          "Qualifies": false,
+          "Completed": 0.0,
+          "Score": 0.0,
+          "IsBool": true,
+          "RankOptionID": "RankOption_10_1_2"
+        },
+        {
+          "QualificationDescription": "Personally Enrolled Active on Left",
+          "Required": "1",
+          "Actual": "0",
+          "Qualifies": false,
+          "Completed": 0.0,
+          "Score": 0.0,
+          "IsBool": false,
+          "RankOptionID": "RankOption_10_1_3"
+        },
+        {
+          "QualificationDescription": "Personally Enrolled Active on Right",
+          "Required": "1",
+          "Actual": "0",
+          "Qualifies": false,
+          "Completed": 0.0,
+          "Score": 0.0,
+          "IsBool": false,
+          "RankOptionID": "RankOption_10_1_4"
+        }
+      ]
+    ]
+  },
+  "Status": 0,
+  "ErrorDescription": "",
+  "Message": "Success",
+  "ErrorTransactionId": null
+}

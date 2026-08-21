@@ -1,0 +1,17 @@
+{
+  "Data": {
+    "Bonuses": [],
+    "Details": null,
+    "PaidAs": {
+      "Key": 0,
+      "Value": ""
+    },
+    "IsBonusUpdate": false,
+    "DecimalPoint": 2,
+    "CurrencySymbol": "$"
+  },
+  "Status": 0,
+  "ErrorDescription": "",
+  "Message": "Success",
+  "ErrorTransactionId": null
+}

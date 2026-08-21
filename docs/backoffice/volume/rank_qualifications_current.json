@@ -1,0 +1,12 @@
+{
+  "Data": {
+    "CustomerID": 34652,
+    "RankID": 0,
+    "RankDescription": null,
+    "PayeeQualificationLegs": []
+  },
+  "Status": 0,
+  "ErrorDescription": "",
+  "Message": "Success",
+  "ErrorTransactionId": null
+}

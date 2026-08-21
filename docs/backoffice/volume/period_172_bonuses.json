@@ -1,0 +1,107 @@
+{
+  "period": {
+    "PeriodId": 172,
+    "PeriodDescription": "Weekly May 15 2025",
+    "PeriodTypeId": 1,
+    "StartDate": "2025-05-09T00:00:00",
+    "EndDate": "2025-05-15T00:00:00",
+    "Total": "50",
+    "PaidAsRank": "0"
+  },
+  "bonuses": {
+    "Data": {
+      "Bonuses": [
+        {
+          "CustomerId": 34652,
+          "PeriodId": 172,
+          "BonusId": "18",
+          "BonusDescription": "Fast Start",
+          "BonusFilter": "Fast Start",
+          "Amount": 40.0,
+          "BonusSortOrder": 0
+        },
+        {
+          "CustomerId": 34652,
+          "PeriodId": 172,
+          "BonusId": "375",
+          "BonusDescription": "Team Commission",
+          "BonusFilter": "Team Commission",
+          "Amount": 10.0,
+          "BonusSortOrder": 0
+        }
+      ],
+      "Details": [
+        {
+          "Earnings": 50.0,
+          "PreviousBalance": 0.0,
+          "Fee": 0.0,
+          "Total": 50.0
+        }
+      ],
+      "PaidAs": {
+        "Key": 0,
+        "Value": ""
+      },
+      "IsBonusUpdate": false,
+      "DecimalPoint": 2,
+      "CurrencySymbol": "$"
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  },
+  "details": {
+    "Data": {
+      "TotalRecords": 2,
+      "PageRecordCount": 2,
+      "PageNo": 1,
+      "BonusDetails": [
+        {
+          "CustomerId": "34652",
+          "BonusId": "",
+          "FromCustomerId": "111668",
+          "FromCustomerName": "LAURIE Anderson",
+          "CustomerType": "Independent Sales Rep (ISR)",
+          "OrderId": "403448",
+          "Other0": "",
+          "Other1": "",
+          "Other2": "",
+          "Other3": "",
+          "SourceAmount": null,
+          "Percentage": "100",
+          "CommissionAmount": "40",
+          "Level": null,
+          "PaidLevel": null,
+          "Description": "Fast Start 1 (Index 1 Bonus purchase by 111668)",
+          "Volume": "40"
+        },
+        {
+          "CustomerId": "34652",
+          "BonusId": "",
+          "FromCustomerId": "111668",
+          "FromCustomerName": "LAURIE Anderson",
+          "CustomerType": "Independent Sales Rep (ISR)",
+          "OrderId": "403448",
+          "Other0": "",
+          "Other1": "",
+          "Other2": "",
+          "Other3": "",
+          "SourceAmount": null,
+          "Percentage": "10",
+          "CommissionAmount": "10",
+          "Level": null,
+          "PaidLevel": null,
+          "Description": "Cycle Pay Weak Leg Volume Payment",
+          "Volume": "100"
+        }
+      ],
+      "DecimalPoint": 2,
+      "CurrencySymbol": "$"
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

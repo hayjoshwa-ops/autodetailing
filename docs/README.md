@@ -21,4 +21,8 @@ Downloaded **Product Resources** (category `10478`) PDFs from the ISR Documents 
 
 See `docs/backoffice/category-10478/README.md` for the file list.
 
+## Business docs & volume (`docs/backoffice/`)
 
+- `category-10478/` — Product Resources brochures only
+- `business/` — Compensation, marketing tools, compliance, X-Caps technical docs
+- `volume/CURRENT-VOLUME.md` — live rank/orders/commission snapshot for `easympg`

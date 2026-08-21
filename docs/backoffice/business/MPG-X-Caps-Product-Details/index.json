@@ -1,0 +1,126 @@
+{
+  "Id": 8861,
+  "Name": "MPG X-Caps Product Details",
+  "SubCategories": [
+    {
+      "Id": 11790,
+      "Name": "MPG X-Caps  Safety Data Sheet",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "MPG X-Caps Safety Data Sheet",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "8e6e3404-676d-482c-a50a-85381c664652",
+          "Message": "Technical Data Sheet",
+          "PreviewUrl": null,
+          "Title": "MPG X-Caps Safety Data sheet",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/908f2d1d-1e84-4719-a5cb-96351574730a/X-Caps Fuel Treatment SDS (80101) 20220901.3.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 11791,
+      "Name": "MPG X-Caps Technical Data Sheet",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "MPG X-Caps Technical Data Sheet",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "557e6871-e99a-4287-b8cb-6b298f288954",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "MPG X-Caps TDS",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/01afd9a9-5d82-4222-9ed0-d5b41a1e24e3/Technical Data Sheet - MPG X-Caps (80101).4.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 11799,
+      "Name": "IMPG X-Caps Insurance Policy",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "Global Insurance Policy",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "33c8cb7c-bcdf-4d84-a55f-0a2b00790afc",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "MPG X Caps Insurance",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/b46cb9b1-ee15-4477-ae9d-ad028108c211/MPGXtreme Certificate of Insurance 2024-5.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 11824,
+      "Name": "MPG X-Caps  Product PDF",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "MPG X-Cap Product Flyer",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "6136063e-d4cd-4ee5-86dc-d265c3d06796",
+          "Message": "MPG X-Cap Product Information",
+          "PreviewUrl": null,
+          "Title": "MPG X-Cap Product Flyer",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/8a304082-2cda-42d2-badd-29ba808e050c/MPG_HighPerformanceFuelSavingsFlyer-2.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 12124,
+      "Name": "MPG X-Caps & Crumbs Test Data",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "Test data  11.3.22",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "7adfb5f7-60ee-4938-be46-2cc12a35552c",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "Test Data sheets on the MPG X-Caps & Crumbs",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/8132f3b2-a48c-4a61-8f15-3738942e0d47/X-CAPS Data Support 20221027-3.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 12638,
+      "Name": "MPG X-Caps Crumbs Flyer",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "0e672455-1975-43ad-bd56-9b6f7abbcc14",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "MPG X-Caps Crumb Flyer",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/27902f35-0241-4fde-b565-9be3e4ad039c/MPG_X_CrumbsFuelSavingsFlyer_Noaddress-2.pdf"
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "4d41f58e-22d2-4890-ba5f-4f586576044f",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "MPG X-Caps Crumb Flyer with Space to Add ISR URL",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/03ba8900-8ec7-4050-8ad6-23361abb1edd/MPG_X_CrumbsFuelSavingsFlyer_withAddress-3.pdf"
+        }
+      ]
+    }
+  ]
+}
