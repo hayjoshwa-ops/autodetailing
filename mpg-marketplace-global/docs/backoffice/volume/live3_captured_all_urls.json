@@ -1,0 +1,132 @@
+[
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=US",
+    "status": 200,
+    "len": 8495
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  }
+]

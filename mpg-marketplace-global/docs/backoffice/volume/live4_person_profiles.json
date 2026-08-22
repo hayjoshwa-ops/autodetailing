@@ -1,0 +1,1522 @@
+[
+  {
+    "person": {
+      "CustomerId": "34657",
+      "FirstName": "Michael",
+      "LastName": "Haywood",
+      "ParentId": "34652",
+      "Level": "1",
+      "Type": "1",
+      "ChildsCount": "0"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|402e88e9-4a9bce3d911ae3fc."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|8b19ffd0-4b20b76ca15cac0d."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "34657",
+              "UplineID": "34652",
+              "FirstName": "Michael",
+              "LastName": "Haywood",
+              "Level": "1"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "111668",
+      "FirstName": "LAURIE",
+      "LastName": "Anderson",
+      "ParentId": "34652",
+      "Level": "1",
+      "Type": "1",
+      "ChildsCount": "1"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 59."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|5bc25af1-4d7b7d642921c4aa."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 63."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|30b7a44b-4030bbfcd02ddc20."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "35266",
+              "UplineID": "34652",
+              "FirstName": "james",
+              "LastName": "ellsworth",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "56807",
+              "UplineID": "35266",
+              "FirstName": "Trisha",
+              "LastName": "Haywood",
+              "Level": "2"
+            },
+            {
+              "CustomerId": "60955",
+              "UplineID": "56807",
+              "FirstName": "Monika",
+              "LastName": "MacDonald",
+              "Level": "3"
+            },
+            {
+              "CustomerId": "111668",
+              "UplineID": "60955",
+              "FirstName": "LAURIE",
+              "LastName": "Anderson",
+              "Level": "4"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "119144",
+      "FirstName": "DEAN",
+      "LastName": "ANDERSON",
+      "ParentId": "111668",
+      "Level": "2",
+      "Type": "1",
+      "ChildsCount": "0"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 59."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|d193b7c3-448f27b9ab741ccc."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 63."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|1f7b7014-4a4972a4d07591f5."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "35266",
+              "UplineID": "34652",
+              "FirstName": "james",
+              "LastName": "ellsworth",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "56807",
+              "UplineID": "35266",
+              "FirstName": "Trisha",
+              "LastName": "Haywood",
+              "Level": "2"
+            },
+            {
+              "CustomerId": "60955",
+              "UplineID": "56807",
+              "FirstName": "Monika",
+              "LastName": "MacDonald",
+              "Level": "3"
+            },
+            {
+              "CustomerId": "111668",
+              "UplineID": "60955",
+              "FirstName": "LAURIE",
+              "LastName": "Anderson",
+              "Level": "4"
+            },
+            {
+              "CustomerId": "119144",
+              "UplineID": "111668",
+              "FirstName": "DEAN",
+              "LastName": "ANDERSON",
+              "Level": "5"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "60955",
+      "FirstName": "Monika",
+      "LastName": "MacDonald",
+      "ParentId": "34652",
+      "Level": "1",
+      "Type": "1",
+      "ChildsCount": "0"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|95aa85a-4dc516311ea08ec1."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|c29bcf9d-4b70ea0a95e6ec93."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "35266",
+              "UplineID": "34652",
+              "FirstName": "james",
+              "LastName": "ellsworth",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "56807",
+              "UplineID": "35266",
+              "FirstName": "Trisha",
+              "LastName": "Haywood",
+              "Level": "2"
+            },
+            {
+              "CustomerId": "60955",
+              "UplineID": "56807",
+              "FirstName": "Monika",
+              "LastName": "MacDonald",
+              "Level": "3"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "56807",
+      "FirstName": "Trisha",
+      "LastName": "Haywood",
+      "ParentId": "34652",
+      "Level": "1",
+      "Type": "1",
+      "ChildsCount": "0"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|8b19ffdf-4b20b76ca15cac0d."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|a99100b-43505d937dab17ce."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "35266",
+              "UplineID": "34652",
+              "FirstName": "james",
+              "LastName": "ellsworth",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "56807",
+              "UplineID": "35266",
+              "FirstName": "Trisha",
+              "LastName": "Haywood",
+              "Level": "2"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "35266",
+      "FirstName": "james",
+      "LastName": "ellsworth",
+      "ParentId": "34652",
+      "Level": "1",
+      "Type": "1",
+      "ChildsCount": "0"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|d89c9b8c-4476cdf97195bfe4."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|bd252809-4554d0e3f690f2f7."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "35266",
+              "UplineID": "34652",
+              "FirstName": "james",
+              "LastName": "ellsworth",
+              "Level": "1"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "34679",
+      "FirstName": "Zechariah",
+      "LastName": "Haywood",
+      "ParentId": "34652",
+      "Level": "1",
+      "Type": "1",
+      "ChildsCount": "1"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|1f7b7029-4a4972a4d07591f5."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|f9e16b89-4b1b4e5067f7c4c1."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "34657",
+              "UplineID": "34652",
+              "FirstName": "Michael",
+              "LastName": "Haywood",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "34661",
+              "UplineID": "34657",
+              "FirstName": "Gabriel",
+              "LastName": "Haywood",
+              "Level": "2"
+            },
+            {
+              "CustomerId": "34675",
+              "UplineID": "34661",
+              "FirstName": "Rino",
+              "LastName": "Maeda",
+              "Level": "3"
+            },
+            {
+              "CustomerId": "34679",
+              "UplineID": "34675",
+              "FirstName": "Zechariah",
+              "LastName": "Haywood",
+              "Level": "4"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "83354",
+      "FirstName": "Michael",
+      "LastName": "Ruzick",
+      "ParentId": "34679",
+      "Level": "2",
+      "Type": "1",
+      "ChildsCount": "0"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|8f6cd9d5-413ddeedbfbbcf9d."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|c29bcfad-4b70ea0a95e6ec93."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "34657",
+              "UplineID": "34652",
+              "FirstName": "Michael",
+              "LastName": "Haywood",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "34661",
+              "UplineID": "34657",
+              "FirstName": "Gabriel",
+              "LastName": "Haywood",
+              "Level": "2"
+            },
+            {
+              "CustomerId": "34675",
+              "UplineID": "34661",
+              "FirstName": "Rino",
+              "LastName": "Maeda",
+              "Level": "3"
+            },
+            {
+              "CustomerId": "34679",
+              "UplineID": "34675",
+              "FirstName": "Zechariah",
+              "LastName": "Haywood",
+              "Level": "4"
+            },
+            {
+              "CustomerId": "83354",
+              "UplineID": "34679",
+              "FirstName": "Michael",
+              "LastName": "Ruzick",
+              "Level": "5"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "34661",
+      "FirstName": "Gabriel",
+      "LastName": "Haywood",
+      "ParentId": "34652",
+      "Level": "1",
+      "Type": "1",
+      "ChildsCount": "1"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|8b19fff3-4b20b76ca15cac0d."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|c9f76752-4f91fb114637c7e0."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "34657",
+              "UplineID": "34652",
+              "FirstName": "Michael",
+              "LastName": "Haywood",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "34661",
+              "UplineID": "34657",
+              "FirstName": "Gabriel",
+              "LastName": "Haywood",
+              "Level": "2"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  },
+  {
+    "person": {
+      "CustomerId": "81757",
+      "FirstName": "Isabel",
+      "LastName": "Campbell",
+      "ParentId": "34661",
+      "Level": "2",
+      "Type": "1",
+      "ChildsCount": "0"
+    },
+    "tries": {
+      "customerData": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Binary. Path 'TreeTypeId', line 1, position 58."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|402e8911-4a9bce3d911ae3fc."
+        }
+      },
+      "customerDataEnroll": {
+        "status": 400,
+        "json": {
+          "errors": {
+            "TreeTypeId": [
+              "Could not convert string to integer: Enrollment. Path 'TreeTypeId', line 1, position 62."
+            ]
+          },
+          "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+          "title": "One or more validation errors occurred.",
+          "status": 400,
+          "traceId": "|bd25281b-4554d0e3f690f2f7."
+        }
+      },
+      "upline": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "CustomerId": "34652",
+              "UplineID": "34650",
+              "FirstName": "Joshua",
+              "LastName": "HAYWOOD",
+              "Level": "0"
+            },
+            {
+              "CustomerId": "34657",
+              "UplineID": "34652",
+              "FirstName": "Michael",
+              "LastName": "Haywood",
+              "Level": "1"
+            },
+            {
+              "CustomerId": "34661",
+              "UplineID": "34657",
+              "FirstName": "Gabriel",
+              "LastName": "Haywood",
+              "Level": "2"
+            },
+            {
+              "CustomerId": "81757",
+              "UplineID": "34661",
+              "FirstName": "Isabel",
+              "LastName": "Campbell",
+              "Level": "3"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "parent": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "ParentID": "34650",
+              "Name": "Tina Shelley",
+              "Email": "tinajoys@icloud.com",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "level": {
+        "status": 200,
+        "json": {
+          "Data": 0,
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "sponsor": {
+        "status": 200,
+        "json": {
+          "Data": [
+            {
+              "SponsorID": "34650",
+              "FirstName": null,
+              "LastName": null,
+              "Name": "Tina Shelley",
+              "Phone": "9315054635",
+              "Phone2": "",
+              "MobilePhone": "9315054635",
+              "Email": "tinajoys@icloud.com",
+              "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+            }
+          ],
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      },
+      "enroller": {
+        "status": 200,
+        "json": {
+          "Data": {
+            "EnrollerID": "34650",
+            "FirstName": "",
+            "LastName": "",
+            "Name": "Tina Shelley",
+            "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+            "MobilePhone": "9315054635",
+            "DayPhone": "9315054635",
+            "EveningPhone": "",
+            "Email": "tinajoys@icloud.com"
+          },
+          "Status": 0,
+          "ErrorDescription": "",
+          "Message": "Success",
+          "ErrorTransactionId": null
+        }
+      }
+    }
+  }
+]

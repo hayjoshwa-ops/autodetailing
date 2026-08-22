@@ -1,88 +1,100 @@
 # easympg — current business snapshot
 
-_Pulled 2026-08-21 12:00 UTC from office2.mpgxtreme.com_
+_Pulled live 2026-08-22 via DirectScale API (`office2` / `api2.directscale.com`) as `easympg`_
 
-## Rank & leadership ladder
-- **Highest rank achieved:** Silver (since 11/07/2024 09:31:22)
-- **Current rank this period:** `0` / RankId `0` (not currently paid-as a leadership rank)
-- **Last commission run:** 08/13/2026 01:57:29
+## Rank & eligibility (live)
 
-### Rank ladder (company)
-- Paid As Silver (id 4)
-- Paid As Gold (id 5)
-- Bronze (id 10)
-- Silver (id 20)
-- Gold (id 30)
-- Platinum (id 40)
-- Sapphire (id 41)
-- Ruby (id 42)
-- Emerald (id 45)
-- Diamond (id 50)
-- Double Diamond (id 60)
-- Triple Diamond (id 70)
-- Blue Diamond (id 80)
-- Royal Diamond (id 90)
-- Presidential Diamond (id 100)
-- Crown Diamond (id 110)
+| Metric | Current | Previous period |
+|--------|---------|-----------------|
+| Highest lifetime rank | **Silver** (since 11/07/2024) | — |
+| Paid-as / current rank | **0** (not paid as leadership) | blank |
+| Team Commission Eligible | **No** | — |
+| PV Monthly | **0** | Personal Volume **0** |
+| Personal ISRs w/ 50 PV | **0** | Personal Active ISR **1** |
+| Active Customers (≥50 QV) | **0** | **0** |
+| Group Volume | — | **100** |
+| Fast Start (prev) | — | **0** |
+| Commission balance | see prior pull (~$10) | — |
 
-### Bronze qualification (needed for team commissions) — current actuals
-- ISR: **0 / 1** (not met)
-- Commission Active ISR (Current Month): **0 / 1** (not met)
-- Personally Enrolled Active on Left: **0 / 1** (not met)
-- Personally Enrolled Active on Right: **0 / 1** (not met)
+### Bronze qualification (live RankQualifications)
 
-### Silver qualification — current actuals
-- Bronze: **0 / 1** (not met)
-- Total PE Active: **0 / 4** (not met)
+| Requirement | Actual | Required | Met |
+|-------------|-------:|---------:|:---:|
+| ISR | 1 | 1 | yes |
+| Commission Active ISR (Current Month) | 0 | 1 | **no** |
+| Personally Enrolled Active on Left | 0 | 1 | **no** |
+| Personally Enrolled Active on Right | 0 | 1 | **no** |
 
-## Volume & orders
-- Personal-volume widget for **Aug 1–31, 2026** returned empty/null (no PV recorded this month yet in that card).
-- Business-snapshot widgets also returned empty data for this account right now.
+Silver still needs Bronze + **4** PE Active (Actual **0**).
 
-### Recent orders (PV/QV/CV)
-| Order | Date | Status | PV | QV | CV | Total |
-|---|---|---|---:|---:|---:|---:|
-| 414080 | 05/21/2025 02:36:43 | Awaiting Shipment | 100 | 100 | 100 | $149.95 |
-| 412202 | 05/19/2025 13:58:02 | Shipped | 100 | 100 | 100 | $149.95 |
-| 372750 | 04/21/2025 02:35:54 | Shipped | 100 | 100 | 100 | $149.95 |
-| 333016 | 03/18/2025 15:32:24 | Shipped | 100 | 100 | 100 | $149.95 |
-| 333015 | 03/18/2025 15:32:13 | Payment Declined | 100 | 100 | 100 | $149.95 |
-| 308383 | 02/21/2025 14:56:28 | Shipped | 100 | 100 | 100 | $149.95 |
+## Binary tree (from `GetCustomerUpline`)
 
-Pattern: recurring **100 PV / 100 QV / 100 CV** orders (~$149.95), roughly monthly through May 2025; nothing newer than May 21, 2025 in the orders widget.
+Company tree type is **Binary**. API does **not** label Left vs Right on this endpoint; it returns placement parent (`UplineID`). Joshua’s two **frontline binary placements**:
 
-## Commissions
-- **Commission balance available:** **$10.0**
-- Historical weekly periods on file: **20** (sample totals below)
+1. **Michael Haywood** `(34657)`
+2. **james ellsworth** `(35266)`
 
-| Period | Dates | Paid total | Paid-as rank |
-|---|---|---:|---|
-| Weekly May 29 2025 | 2025-05-23 → 2025-05-29 | $10 | 0 |
-| Weekly May 15 2025 | 2025-05-09 → 2025-05-15 | $50 | 0 |
-| Weekly May 01 2025 | 2025-04-25 → 2025-05-01 | $10 | 0 |
-| Weekly April 10 2025 | 2025-04-04 → 2025-04-10 | $10 | 0 |
-| Weekly March 27 2025 | 2025-03-21 → 2025-03-27 | $10 | 0 |
-| Weekly March 13 2025 | 2025-03-07 → 2025-03-13 | $10 | 0 |
-| Weekly February 27 2025 | 2025-02-21 → 2025-02-27 | $15 | 0 |
-| Weekly February 13 2025 | 2025-02-07 → 2025-02-13 | $15 | 0 |
-| Weekly January 30 2025 | 2025-01-24 → 2025-01-30 | $15 | 0 |
-| Weekly January 16 2025 | 2025-01-10 → 2025-01-16 | $15 | 0 |
-| Weekly January 09 2025 | 2025-01-03 → 2025-01-09 | $10 | 0 |
-| Weekly December 26 2024 | 2024-12-20 → 2024-12-26 | $10 | 0 |
+### Placement map (parent → children)
 
+```
+Joshua HAYWOOD (34652)  [ID 1E6EC]
+├── Michael Haywood (34657)          ← frontline A
+│   └── Gabriel Haywood (34661)
+│       ├── Rino Maeda (34675)
+│       │   └── Zechariah Haywood (34679)
+│       │       └── Michael Ruzick (83354)
+│       └── Isabel Campbell (81757)
+└── james ellsworth (35266)          ← frontline B
+    └── Trisha Haywood (56807)
+        └── Monika MacDonald (60955)
+            └── LAURIE Anderson (111668)
+                └── DEAN ANDERSON (119144)
+```
 
-### Example week detail (May 15, 2025 — $50)
-- **Fast Start $40** from Laurie Anderson (ISR order 403448)
-- **Team Commission $10** — “Cycle Pay Weak Leg Volume Payment” (100 volume)
+**Personally enrolled under Joshua (enrollment tree):** Michael, james, Trisha, Monika, Laurie, Gabriel, Zechariah (+ deeper: Dean under Laurie, Isabel under Gabriel, Ruzick under Zechariah). Holding tank: **empty**.
 
-## Business / compensation docs now in repo
-- `docs/backoffice/business/Compensation-PDF/` — How to Become Team Commission Eligible PDF + public ISR compensation overview + weblinks to Quick Guide
-- `docs/backoffice/business/PDFs-Marketing-Tools/` — autoship options, CJX tools
-- `docs/backoffice/business/MPG-Compliance/` — internet promotion guidelines
-- `docs/backoffice/business/MPG-X-Caps-Product-Details/` — X-Caps SDS/TDS/flyers
-- Product brochures remain under `docs/backoffice/category-10478/` (not business/comp)
+> **Left/Right label gap:** Bronze tracks PE Active Left/Right separately, but the live APIs did not return numeric Left/Right **volume** or which frontline is Left vs Right. Confirm in Visual Tree / Team Dashboard which of Michael vs james sits **Right**.
 
-## Notes
-- Category **10478 Product Resources** did **not** include commissions/leadership PDFs.
-- Comp Quick Guide in the library is a **web link** (gemsite / share.mpg.plus), not a hosted PDF file.
-- Live left/right binary leg volumes were not exposed by the snapshot widgets for this account (null). Bronze quals show **0** personally enrolled active on both legs right now.
+### Historical “weak leg” signal (cycle pay sources)
+
+Almost every **Cycle Pay Weak Leg Volume Payment** (typically **100 vol / $10**, sometimes $15) credited volume from people on the **james → Trisha → Monika → Laurie** chain, plus **April Joy Burton Hooker** `(75389)` (Preferred Customer; upline not returned by API).
+
+| Implication | Detail |
+|-------------|--------|
+| Historical weak side | Volume that flushed for weak-leg pay clustered on the **james/Trisha** chain |
+| If your “strong right” is Michael’s leg | Matches this pattern: build/reactivate the **james** side (weak) |
+| If your strong right is james’s leg | Tell the Analyst — labels would be reversed |
+
+## Personally enrolled vs binary seat
+
+| Name | ID | Enrollment parent | Binary parent (UplineID) |
+|------|-----|-------------------|--------------------------|
+| Michael Haywood | 34657 | Joshua | Joshua (frontline) |
+| james ellsworth | 35266 | Joshua | Joshua (frontline) |
+| Trisha Haywood | 56807 | Joshua | james |
+| Monika MacDonald | 60955 | Joshua | Trisha |
+| LAURIE Anderson | 111668 | Joshua | Monika |
+| Gabriel Haywood | 34661 | Joshua | Michael |
+| Zechariah Haywood | 34679 | Joshua | Rino (under Gabriel) |
+
+## Analyst takeaway (actionable)
+
+1. **You are not team-commission eligible** until personal **Commission Active ISR** + **1 PE Active Left + 1 PE Active Right** in the same month (and 50 QV / company activity rules).
+2. **PV is 0 this month** — personal order/autoship first so you count as active.
+3. **Two frontline binary seats exist** (Michael + james). Structure is not empty; **activity** is.
+4. **Priority placement for new active partners:** the historically weak **james/Trisha** chain (unless you confirm Right = that chain).
+5. Reactivate/rebuild **one PE active per leg** before stacking more on the strong side.
+
+## Raw artifacts this pull
+
+- `live_bizsnap_User_34652.json` — business snapshot metrics  
+- `live2_rank_qual_10.json` — Bronze quals  
+- `live3_enroll_downline_L1.json` — enrollment tree  
+- `live5_binary_map.json` — uplines + weak-leg payment history  
+- `live3_all_bonus_details.json` — period bonus details  
+
+## Notes / limits
+
+- Office **UI login** via browser automation stayed on the Login page (form submit / possible captcha); **API token auth succeeded** and is the source of truth for this file.
+- `VolumeHistoryByDate` and several widgets still return null/errors for this account — no live Left/Right **volume numbers**.
+- Category **10478** remains Product Resources only; binary volumes are not in that library.

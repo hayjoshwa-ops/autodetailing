@@ -1,0 +1,40 @@
+{
+  "status": 200,
+  "json": {
+    "Data": {
+      "CustomerID": 34652,
+      "RankID": 4,
+      "RankDescription": "Paid As Silver",
+      "PayeeQualificationLegs": [
+        [
+          {
+            "QualificationDescription": "Silver Rank From Original Silver Pack (60 Day)",
+            "Required": "1",
+            "Actual": "0",
+            "Qualifies": false,
+            "Completed": 0,
+            "Score": 0,
+            "IsBool": true,
+            "RankOptionID": "RankOption_4_1_1"
+          }
+        ],
+        [
+          {
+            "QualificationDescription": "Silver Rank From New Silver Pack (30 Day)",
+            "Required": "1",
+            "Actual": "0",
+            "Qualifies": false,
+            "Completed": 0,
+            "Score": 0,
+            "IsBool": true,
+            "RankOptionID": "RankOption_4_2_2"
+          }
+        ]
+      ]
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

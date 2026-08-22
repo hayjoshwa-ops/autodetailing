@@ -1,0 +1,7 @@
+{
+  "url": "https://api2.directscale.com/api/TreeAndDownlines/GetTree?customerId=34652&treeType=1",
+  "status": 404,
+  "json": {
+    "raw": ""
+  }
+}

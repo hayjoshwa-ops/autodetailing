@@ -1,0 +1,302 @@
+[
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api.directscale.com/LoginContent/mpgxtreme",
+    "status": 200,
+    "len": 2
+  },
+  {
+    "url": "https://api.directscale.com/Site/Info/mpgxtreme/Office2",
+    "status": 200,
+    "len": 1580
+  },
+  {
+    "url": "https://api.directscale.com/Strings/mpgxtreme/Office2/en-US",
+    "status": 200,
+    "len": 110922
+  },
+  {
+    "url": "https://api.directscale.com/ExternalServices/?client=mpgxtreme",
+    "status": 200,
+    "len": 753
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/js?libraries=places&key=AIzaSyDJCz5NbVLwwnb0KSjqII6-HGBn8tQeYQM",
+    "status": 200,
+    "len": 300000
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "status": 200,
+    "len": 3
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api.directscale.com/LoginContent/mpgxtreme",
+    "status": 200,
+    "len": 2
+  },
+  {
+    "url": "https://api.directscale.com/Site/Info/mpgxtreme/Office2",
+    "status": 200,
+    "len": 1580
+  },
+  {
+    "url": "https://api.directscale.com/Strings/mpgxtreme/Office2/en-US",
+    "status": 200,
+    "len": 110922
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/js?libraries=places&key=AIzaSyDJCz5NbVLwwnb0KSjqII6-HGBn8tQeYQM",
+    "status": 200,
+    "len": 300000
+  },
+  {
+    "url": "https://api.directscale.com/ExternalServices/?client=mpgxtreme",
+    "status": 200,
+    "len": 753
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "status": 200,
+    "len": 3
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api.directscale.com/LoginContent/mpgxtreme",
+    "status": 200,
+    "len": 2
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/js?libraries=places&key=AIzaSyDJCz5NbVLwwnb0KSjqII6-HGBn8tQeYQM",
+    "status": 200,
+    "len": 300000
+  },
+  {
+    "url": "https://api.directscale.com/ExternalServices/?client=mpgxtreme",
+    "status": 200,
+    "len": 753
+  },
+  {
+    "url": "https://api.directscale.com/Site/Info/mpgxtreme/Office2",
+    "status": 200,
+    "len": 1580
+  },
+  {
+    "url": "https://api.directscale.com/Strings/mpgxtreme/Office2/en-US",
+    "status": 200,
+    "len": 110922
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "status": 200,
+    "len": 3
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api.directscale.com/Strings/mpgxtreme/Office2/en-US",
+    "status": 200,
+    "len": 110922
+  },
+  {
+    "url": "https://api.directscale.com/Site/Info/mpgxtreme/Office2",
+    "status": 200,
+    "len": 1580
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/js?libraries=places&key=AIzaSyDJCz5NbVLwwnb0KSjqII6-HGBn8tQeYQM",
+    "status": 200,
+    "len": 300000
+  },
+  {
+    "url": "https://api.directscale.com/ExternalServices/?client=mpgxtreme",
+    "status": 200,
+    "len": 753
+  },
+  {
+    "url": "https://api.directscale.com/LoginContent/mpgxtreme",
+    "status": 200,
+    "len": 2
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "status": 200,
+    "len": 3
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api.directscale.com/Site/Info/mpgxtreme/Office2",
+    "status": 200,
+    "len": 1580
+  },
+  {
+    "url": "https://api.directscale.com/LoginContent/mpgxtreme",
+    "status": 200,
+    "len": 2
+  },
+  {
+    "url": "https://api.directscale.com/Strings/mpgxtreme/Office2/en-US",
+    "status": 200,
+    "len": 110922
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/js?libraries=places&key=AIzaSyDJCz5NbVLwwnb0KSjqII6-HGBn8tQeYQM",
+    "status": 200,
+    "len": 300000
+  },
+  {
+    "url": "https://api.directscale.com/ExternalServices/?client=mpgxtreme",
+    "status": 200,
+    "len": 753
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "status": 200,
+    "len": 3
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=loginOrAuthentication",
+    "status": 200,
+    "len": 147
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetCommonSettings?countryCode=default",
+    "status": 200,
+    "len": 9821
+  },
+  {
+    "url": "https://api2.directscale.com/api/CommonSettings/GetPageSetting?Key=global",
+    "status": 200,
+    "len": 1039
+  },
+  {
+    "url": "https://api2.directscale.com/api/Company/Details",
+    "status": 200,
+    "len": 658
+  },
+  {
+    "url": "https://api.directscale.com/LoginContent/mpgxtreme",
+    "status": 200,
+    "len": 2
+  },
+  {
+    "url": "https://api.directscale.com/Site/Info/mpgxtreme/Office2",
+    "status": 200,
+    "len": 1580
+  },
+  {
+    "url": "https://api.directscale.com/Strings/mpgxtreme/Office2/en-US",
+    "status": 200,
+    "len": 110922
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/js?libraries=places&key=AIzaSyDJCz5NbVLwwnb0KSjqII6-HGBn8tQeYQM",
+    "status": 200,
+    "len": 300000
+  },
+  {
+    "url": "https://api.directscale.com/ExternalServices/?client=mpgxtreme",
+    "status": 200,
+    "len": 753
+  },
+  {
+    "url": "https://maps.googleapis.com/maps/api/mapsjs/gen_204?csp_test=true",
+    "status": 200,
+    "len": 3
+  }
+]
