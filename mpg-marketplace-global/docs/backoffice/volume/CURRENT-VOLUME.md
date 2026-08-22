@@ -42,6 +42,22 @@ The separate **Qualification / Personal Volume** widget for Aug 1–31 returned 
 
 Artifacts: `dash_home_visible.txt`, `dash_home_full.png`, `dash_bizsnap.json`, `live_bizsnap_User_34652.json`
 
+## Visual Tree (Binary) — official Left / Right volume
+
+_Source: ISR screenshot of Home → Visual Tree (Binary) volume grid, 2026-08-22. Binary pay plan: volume includes downline/spillover activity under each leg, not only personal enrollments._
+
+| Metric | Left Leg | Right Leg |
+|--------|--------:|----------:|
+| Rollover QV | **100** | **504,548** |
+| Total Monthly QV (Toward Rank) | **100** | **518,153** |
+| New Weekly CV | **0** | **800** |
+| Total CV (Rollover included) | **0** | **800** |
+| # of ISRs | **5** | **601** |
+
+**Read:** Right leg is the strong / spillover-heavy side. Left is the weak leg (~100 QV rollover) — same order of magnitude as historical “Cycle Pay Weak Leg Volume Payment” (100 vol). Team commissions cycle off the **weak** leg, so unpaid right-side volume sits until left catches up.
+
+Matches earlier tree map: weak-leg cycle sources clustered on the **james → Trisha → Monika → Laurie** chain (left); deeper/spillover mass sits on the **right**.
+
 ## Rank & eligibility (live)
 
 | Metric | Current | Previous period |
@@ -67,9 +83,11 @@ Artifacts: `dash_home_visible.txt`, `dash_home_full.png`, `dash_bizsnap.json`, `
 
 Silver still needs Bronze + **4** PE Active (Actual **0**).
 
-## Binary tree (from `GetCustomerUpline`)
+## Binary tree (from `GetCustomerUpline` + Visual Tree volumes)
 
-Company tree type is **Binary**. API does **not** label Left vs Right on this endpoint; it returns placement parent (`UplineID`). Joshua’s two **frontline binary placements**:
+Company tree type is **Binary**. Visual Tree confirms **Right = strong** (~518k monthly QV, 601 ISRs) and **Left = weak** (~100 QV, 5 ISRs). Volume on the right is largely **activity under you from the binary / spillover**, not only people you personally enrolled.
+
+Joshua’s two **frontline binary placements** (from upline parent map):
 
 1. **Michael Haywood** `(34657)`
 2. **james ellsworth** `(35266)`
@@ -78,13 +96,13 @@ Company tree type is **Binary**. API does **not** label Left vs Right on this en
 
 ```
 Joshua HAYWOOD (34652)  [ID 1E6EC]
-├── Michael Haywood (34657)          ← frontline A
+├── Michael Haywood (34657)          ← one frontline (confirm side in Visual Tree)
 │   └── Gabriel Haywood (34661)
 │       ├── Rino Maeda (34675)
 │       │   └── Zechariah Haywood (34679)
 │       │       └── Michael Ruzick (83354)
 │       └── Isabel Campbell (81757)
-└── james ellsworth (35266)          ← frontline B
+└── james ellsworth (35266)          ← other frontline
     └── Trisha Haywood (56807)
         └── Monika MacDonald (60955)
             └── LAURIE Anderson (111668)
@@ -93,17 +111,9 @@ Joshua HAYWOOD (34652)  [ID 1E6EC]
 
 **Personally enrolled under Joshua (enrollment tree):** Michael, james, Trisha, Monika, Laurie, Gabriel, Zechariah (+ deeper: Dean under Laurie, Isabel under Gabriel, Ruzick under Zechariah). Holding tank: **empty**.
 
-> **Left/Right label gap:** Bronze tracks PE Active Left/Right separately, but the live APIs did not return numeric Left/Right **volume** or which frontline is Left vs Right. Confirm in Visual Tree / Team Dashboard which of Michael vs james sits **Right**.
-
 ### Historical “weak leg” signal (cycle pay sources)
 
-Almost every **Cycle Pay Weak Leg Volume Payment** (typically **100 vol / $10**, sometimes $15) credited volume from people on the **james → Trisha → Monika → Laurie** chain, plus **April Joy Burton Hooker** `(75389)` (Preferred Customer; upline not returned by API).
-
-| Implication | Detail |
-|-------------|--------|
-| Historical weak side | Volume that flushed for weak-leg pay clustered on the **james/Trisha** chain |
-| If your “strong right” is Michael’s leg | Matches this pattern: build/reactivate the **james** side (weak) |
-| If your strong right is james’s leg | Tell the Analyst — labels would be reversed |
+Almost every **Cycle Pay Weak Leg Volume Payment** (typically **100 vol / $10**, sometimes $15) credited volume from people on the **james → Trisha → Monika → Laurie** chain, plus **April Joy Burton Hooker** `(75389)`. That lines up with today’s Left Rollover QV **100**.
 
 ## Personally enrolled vs binary seat
 
@@ -119,11 +129,11 @@ Almost every **Cycle Pay Weak Leg Volume Payment** (typically **100 vol / $10**,
 
 ## Analyst takeaway (actionable)
 
-1. **You are not team-commission eligible** until personal **Commission Active ISR** + **1 PE Active Left + 1 PE Active Right** in the same month (and 50 QV / company activity rules).
-2. **PV is 0 this month** — personal order/autoship first so you count as active.
-3. **Two frontline binary seats exist** (Michael + james). Structure is not empty; **activity** is.
-4. **Priority placement for new active partners:** the historically weak **james/Trisha** chain (unless you confirm Right = that chain).
-5. Reactivate/rebuild **one PE active per leg** before stacking more on the strong side.
+1. **Binary reality:** ~**518k** monthly QV / **601** ISRs on the **right** (spillover/under-you activity) vs **100** QV / **5** ISRs on the **left**. Pay cycles on the weak leg — right-side volume is mostly **parked** until left grows.
+2. **You are not team-commission eligible** until personal **Commission Active ISR** + **1 PE Active Left + 1 PE Active Right** in the same month (and 50 QV / company activity rules). PV is **0** this month — personal order/autoship first.
+3. **Build the LEFT only** for new personally enrolled actives / placements (holding-tank → left). Do not add builders to the right until left is active and cycling.
+4. Goal shape: get left weekly/monthly CV moving (even small repeating 50–100 QV actives) so weak-leg cycles unlock against the huge right rollover.
+5. Product lane still: customers first (pHix/VeraCell), then place new ISRs **left**.
 
 ## Raw artifacts this pull
 
