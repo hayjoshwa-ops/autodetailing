@@ -1,6 +1,46 @@
 # easympg — current business snapshot
 
-_Pulled live 2026-08-22 via DirectScale API (`office2` / `api2.directscale.com`) as `easympg`_
+_Pulled live 2026-08-22 via DirectScale API + Home dashboard scrape (`office2`) as `easympg`_
+
+## Main Home dashboard (what you see after login)
+
+Home tabs: **UPDATES · QUALIFICATION · COMMISSIONS · SHARING LINKS · TRAINING**
+
+Also on Home (below the carousel / countdown):
+
+### Commission Period Countdown
+- Weekly / Monthly timers (period clocks only — not leg volume)
+
+### Current Calendar Month Business Snapshot
+
+**CURRENT**
+
+| Tile | Value |
+|------|------:|
+| Team Commission Eligible | **No** (X) |
+| PV Monthly | **0** |
+| Highest Lifetime Rank | **Silver** |
+| # of Personal ISRs with 50 PV this month | **0** |
+| # of Active Customers | **0** |
+| # of Personal Platinums | **0** |
+| # of Personal Diamonds | **0** |
+| Your ID Number | **1E6EC** |
+| User Name | **easympg** |
+
+**PREVIOUS**
+
+| Tile | Value |
+|------|------:|
+| Last Month's Paid Rank | _(blank)_ |
+| Fast Start Commissions | **0** |
+| Personal Volume | **0** |
+| Personal Active ISR | **1** |
+| Personal Active Customers | **0** |
+| Group Volume | **100** |
+
+The separate **Qualification / Personal Volume** widget for Aug 1–31 returned **empty (`null`)** — no Left/Right volume numbers on that card this month.
+
+Artifacts: `dash_home_visible.txt`, `dash_home_full.png`, `dash_bizsnap.json`, `live_bizsnap_User_34652.json`
 
 ## Rank & eligibility (live)
 

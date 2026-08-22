@@ -1,0 +1,202 @@
+{
+  "status": 200,
+  "json": {
+    "Data": {
+      "Description": null,
+      "Settings": [
+        {
+          "DefaultRankDisplay": "RankId"
+        }
+      ],
+      "Data": [
+        [
+          {
+            "CustomerId": "34652",
+            "HighestRankId": "20",
+            "HighestRank": "Silver",
+            "HighestRankAchivedDate": "11/07/2024 07:31:22",
+            "BackRankId": "0",
+            "RankId": "0",
+            "Rank": "0",
+            "Score": "0",
+            "NextRankId": "4",
+            "PRankId": "4",
+            "LastRankId": "0",
+            "LastRank": "0",
+            "LastCommissionRunDate": "08/12/2026 23:57:29",
+            "CurrentRank": "0"
+          }
+        ],
+        [
+          {
+            "RankID": "4",
+            "RankDescription": "Paid As Silver",
+            "Score": "0"
+          },
+          {
+            "RankID": "5",
+            "RankDescription": "Paid As Gold",
+            "Score": "0"
+          },
+          {
+            "RankID": "10",
+            "RankDescription": "Bronze",
+            "Score": "25"
+          },
+          {
+            "RankID": "20",
+            "RankDescription": "Silver",
+            "Score": "0"
+          },
+          {
+            "RankID": "30",
+            "RankDescription": "Gold",
+            "Score": "0"
+          },
+          {
+            "RankID": "40",
+            "RankDescription": "Platinum",
+            "Score": "0"
+          },
+          {
+            "RankID": "41",
+            "RankDescription": "Sapphire",
+            "Score": "34"
+          },
+          {
+            "RankID": "42",
+            "RankDescription": "Ruby",
+            "Score": "34"
+          },
+          {
+            "RankID": "45",
+            "RankDescription": "Emerald",
+            "Score": "33"
+          },
+          {
+            "RankID": "50",
+            "RankDescription": "Diamond",
+            "Score": "25"
+          },
+          {
+            "RankID": "60",
+            "RankDescription": "Double Diamond",
+            "Score": "16"
+          },
+          {
+            "RankID": "70",
+            "RankDescription": "Triple Diamond",
+            "Score": "16"
+          },
+          {
+            "RankID": "80",
+            "RankDescription": "Blue Diamond",
+            "Score": "14"
+          },
+          {
+            "RankID": "90",
+            "RankDescription": "Royal Diamond",
+            "Score": "14"
+          },
+          {
+            "RankID": "100",
+            "RankDescription": "Presidential Diamond",
+            "Score": "16"
+          },
+          {
+            "RankID": "110",
+            "RankDescription": "Crown Diamond",
+            "Score": "14"
+          }
+        ],
+        [
+          {
+            "RankID": "4",
+            "RankDescription": "Paid As Silver",
+            "Score": "0"
+          },
+          {
+            "RankID": "5",
+            "RankDescription": "Paid As Gold",
+            "Score": "0"
+          },
+          {
+            "RankID": "10",
+            "RankDescription": "Bronze",
+            "Score": "0"
+          },
+          {
+            "RankID": "20",
+            "RankDescription": "Silver",
+            "Score": "0"
+          },
+          {
+            "RankID": "30",
+            "RankDescription": "Gold",
+            "Score": "0"
+          },
+          {
+            "RankID": "40",
+            "RankDescription": "Platinum",
+            "Score": "0"
+          },
+          {
+            "RankID": "41",
+            "RankDescription": "Sapphire",
+            "Score": "0"
+          },
+          {
+            "RankID": "42",
+            "RankDescription": "Ruby",
+            "Score": "0"
+          },
+          {
+            "RankID": "45",
+            "RankDescription": "Emerald",
+            "Score": "0"
+          },
+          {
+            "RankID": "50",
+            "RankDescription": "Diamond",
+            "Score": "0"
+          },
+          {
+            "RankID": "60",
+            "RankDescription": "Double Diamond",
+            "Score": "0"
+          },
+          {
+            "RankID": "70",
+            "RankDescription": "Triple Diamond",
+            "Score": "0"
+          },
+          {
+            "RankID": "80",
+            "RankDescription": "Blue Diamond",
+            "Score": "0"
+          },
+          {
+            "RankID": "90",
+            "RankDescription": "Royal Diamond",
+            "Score": "0"
+          },
+          {
+            "RankID": "100",
+            "RankDescription": "Presidential Diamond",
+            "Score": "0"
+          },
+          {
+            "RankID": "110",
+            "RankDescription": "Crown Diamond",
+            "Score": "0"
+          }
+        ]
+      ],
+      "ElementAccess": "38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,262"
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

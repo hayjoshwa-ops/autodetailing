@@ -1,0 +1,136 @@
+{
+  "status": 200,
+  "json": {
+    "ClientMetrics": [
+      {
+        "Description": "<p>Also known as Binary Qualified and that you are currently eligible to earn Team Commissions.</p>",
+        "Name": "Team Commission Eligible",
+        "Value": "<svg viewBox='-297 389 16 16' style='width: 24px; height: 24px'><path fill='#FFF' d='M-286.7,397l4,4.1l-2.3,2.4l-4-4.1l-4,4.1l-2.3-2.4l4-4.1l-4-4.1l2.4-2.2l3.9,4l3.9-4l2.4,2.2L-286.7,397z'/></svg>",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p>Personal Volume Monthly</p>",
+        "Name": "PV Monthly",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p>Highest Rank Achieved Since Enrollment Date</p>",
+        "Name": "Highest Lifetime Rank",
+        "Value": "Silver",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p><a style=\"color: white;\" href=\"https://office2.mpgxtreme.com/app.html#/ReportCenter/View/8.PersonalISRswith50PV\">Click Here to See Your Report</a>&nbsp;</p>",
+        "Name": "# of Personal ISRs with 50 PV this month",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p><a style=\"color: white;\" href=\"https://office2.mpgxtreme.com/app.html#/ReportCenter/View/1.PersonalCustomers\">This tile reflects your number of personal customers with at least 50 QV this month. Click here to see a report of all your personal customers - including those with at least 50 QV this month</a>&nbsp;</p>",
+        "Name": "# of Active Customers",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p><a style=\"color: white;\" href=\"https://office2.mpgxtreme.com/app.html#/ReportCenter/View/**PersonalPlatinums\">Click Here</a>&nbsp;</p>",
+        "Name": "# of Personal Platinums",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p><a style=\"color: white;\" href=\"https://office2.mpgxtreme.com/app.html#/ReportCenter/View/PersonalPlatinums&amp;Diamonds\">Click Here</a>&nbsp;</p>",
+        "Name": "# of Personal Diamonds",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p>ID number</p>",
+        "Name": "Your ID Number",
+        "Value": "1E6EC",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      },
+      {
+        "Description": "<p>Last Month's Paid Rank</p>",
+        "Name": "Last Month's Paid Rank",
+        "Value": "",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p>Fast Start Commissions</p>",
+        "Name": "Fast Start Commissions",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p><a style=\"color: white;\" href=\"https://office2.mpgxtreme.com/app.html#/commissions\">Click Here to See Your Commission History</a>&nbsp;</p>",
+        "Name": "Commission History",
+        "Value": "Click Here",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p>Personal Volume</p>",
+        "Name": "Personal Volume",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p>Previous Personal Active ISR</p>",
+        "Name": "Personal Active ISR",
+        "Value": "1",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p>Personal Active Customers&nbsp;</p>",
+        "Name": "Personal Active Customers",
+        "Value": "0",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p>Group Volume</p>",
+        "Name": "Group Volume",
+        "Value": "100",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p>Enrollment Date</p>",
+        "Name": "Enrollment Date",
+        "Value": "12/29/2022 13:54:22",
+        "IsRestricted": false,
+        "MetricGroupId": 18600
+      },
+      {
+        "Description": "<p>User Name</p>",
+        "Name": "User Name",
+        "Value": "easympg",
+        "IsRestricted": false,
+        "MetricGroupId": 18599
+      }
+    ],
+    "MetricGroups": [
+      {
+        "Id": 18599,
+        "Name": "CURRENT"
+      },
+      {
+        "Id": 18600,
+        "Name": "PREVIOUS"
+      }
+    ]
+  }
+}
