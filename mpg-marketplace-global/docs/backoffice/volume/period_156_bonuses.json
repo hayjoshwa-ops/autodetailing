@@ -1,0 +1,79 @@
+{
+  "period": {
+    "PeriodId": 156,
+    "PeriodDescription": "Weekly February 13 2025",
+    "PeriodTypeId": 1,
+    "StartDate": "2025-02-07T00:00:00",
+    "EndDate": "2025-02-13T00:00:00",
+    "Total": "15",
+    "PaidAsRank": "0"
+  },
+  "bonuses": {
+    "Data": {
+      "Bonuses": [
+        {
+          "CustomerId": 34652,
+          "PeriodId": 156,
+          "BonusId": "375",
+          "BonusDescription": "Team Commission",
+          "BonusFilter": "Team Commission",
+          "Amount": 15.0,
+          "BonusSortOrder": 0
+        }
+      ],
+      "Details": [
+        {
+          "Earnings": 15.0,
+          "PreviousBalance": 0.0,
+          "Fee": 0.0,
+          "Total": 15.0
+        }
+      ],
+      "PaidAs": {
+        "Key": 0,
+        "Value": ""
+      },
+      "IsBonusUpdate": false,
+      "DecimalPoint": 2,
+      "CurrencySymbol": "$"
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  },
+  "details": {
+    "Data": {
+      "TotalRecords": 1,
+      "PageRecordCount": 1,
+      "PageNo": 1,
+      "BonusDetails": [
+        {
+          "CustomerId": "34652",
+          "BonusId": "",
+          "FromCustomerId": "60946",
+          "FromCustomerName": "Monika MacDonald",
+          "CustomerType": "Preferred Customer",
+          "OrderId": "298928",
+          "Other0": "",
+          "Other1": "",
+          "Other2": "",
+          "Other3": "",
+          "SourceAmount": null,
+          "Percentage": "15",
+          "CommissionAmount": "15",
+          "Level": null,
+          "PaidLevel": null,
+          "Description": "Cycle Pay Weak Leg Volume Payment",
+          "Volume": "100"
+        }
+      ],
+      "DecimalPoint": 2,
+      "CurrencySymbol": "$"
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

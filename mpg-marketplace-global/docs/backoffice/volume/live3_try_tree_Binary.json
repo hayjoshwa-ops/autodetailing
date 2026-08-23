@@ -1,0 +1,14 @@
+{
+  "status": 400,
+  "json": {
+    "errors": {
+      "ID": [
+        "Could not convert string to integer: Binary. Path 'ID', line 1, position 33."
+      ]
+    },
+    "type": "https://tools.ietf.org/html/rfc7231#section-6.5.1",
+    "title": "One or more validation errors occurred.",
+    "status": 400,
+    "traceId": "|f9e16b25-4b1b4e5067f7c4c1."
+  }
+}

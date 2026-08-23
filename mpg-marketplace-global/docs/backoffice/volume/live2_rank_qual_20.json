@@ -1,0 +1,38 @@
+{
+  "status": 200,
+  "json": {
+    "Data": {
+      "CustomerID": 34652,
+      "RankID": 20,
+      "RankDescription": "Silver",
+      "PayeeQualificationLegs": [
+        [
+          {
+            "QualificationDescription": "Bronze",
+            "Required": "1",
+            "Actual": "0",
+            "Qualifies": false,
+            "Completed": 0,
+            "Score": 0,
+            "IsBool": true,
+            "RankOptionID": "RankOption_20_1_1"
+          },
+          {
+            "QualificationDescription": "Total PE Active",
+            "Required": "4",
+            "Actual": "0",
+            "Qualifies": false,
+            "Completed": 0,
+            "Score": 0,
+            "IsBool": false,
+            "RankOptionID": "RankOption_20_1_2"
+          }
+        ]
+      ]
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

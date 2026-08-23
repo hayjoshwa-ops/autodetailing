@@ -1,0 +1,88 @@
+:root {
+  --bg-deep: #060a14;
+  --bg: #080e1a;
+  --bg-lift: #0f1730;
+  --line: rgba(77, 184, 255, 0.18);
+  --text: #e8f1ff;
+  --muted: #8aa0bf;
+  --accent: #4db8ff;
+  --accent-hot: #7ad0ff;
+  --good: #3dd68c;
+  --warn: #f0b429;
+  --bad: #ff6b7a;
+  --font-display: 'Orbitron', sans-serif;
+  --font-body: 'Rajdhani', sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text);
+  background:
+    radial-gradient(ellipse 90% 60% at 80% -10%, rgba(77, 184, 255, 0.22), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 10% 20%, rgba(30, 80, 160, 0.28), transparent 50%),
+    linear-gradient(180deg, #0a1224 0%, var(--bg-deep) 45%, #050810 100%);
+  background-attachment: fixed;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulseGlow {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes drawLine {
+  from {
+    stroke-dashoffset: 240;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}

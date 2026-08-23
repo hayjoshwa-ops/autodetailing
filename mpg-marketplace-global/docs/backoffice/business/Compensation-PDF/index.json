@@ -1,0 +1,54 @@
+{
+  "Id": 8744,
+  "Name": "Compensation PDF",
+  "SubCategories": [
+    {
+      "Id": 12358,
+      "Name": "Compensation Plan Docs",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "WebLink",
+          "Description": "Compensation Plan Overview PDF",
+          "EmbedCode": null,
+          "FileExtension": "URL",
+          "Id": "32cbb72b-5031-4a12-b96f-8762c93ae569",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "Quick Guide Compensation Plan",
+          "Url": "https://share.mpg.plus/K7XOLq7c7"
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "dabcf4cb-32dc-40e3-ae29-2824be2412c9",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "How to Become Team Commission Eligible PDF",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/21c8d052-729d-41fb-b53f-bdb0cd7254c5/How to Become Bronze Team Commissions Cycle 9-10-24 PDF.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14530,
+      "Name": "Resumen del Plan de Compensaci\u00f3n de MPG",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "WebLink",
+          "Description": "",
+          "EmbedCode": null,
+          "FileExtension": "URL",
+          "Id": "62b19c12-b3d1-46f3-a7ae-422873bef655",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "Resumen del Plan de Compensaci\u00f3n de MPG",
+          "Url": "https://share.mpg.plus/8_7COYSDW"
+        }
+      ]
+    }
+  ]
+}

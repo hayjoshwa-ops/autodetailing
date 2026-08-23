@@ -1,0 +1,13 @@
+{
+  "Data": {
+    "Checks": [],
+    "TotalChecks": 11,
+    "PaymentFilterTypes": [
+      "Weekly"
+    ]
+  },
+  "Status": 0,
+  "ErrorDescription": "",
+  "Message": "Success",
+  "ErrorTransactionId": null
+}

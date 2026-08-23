@@ -1,0 +1,1143 @@
+{
+  "self_upline": {
+    "status": 200,
+    "json": {
+      "Data": [
+        {
+          "CustomerId": "34652",
+          "UplineID": "34650",
+          "FirstName": "Joshua",
+          "LastName": "HAYWOOD",
+          "Level": "0"
+        }
+      ],
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "self_parent": {
+    "status": 200,
+    "json": {
+      "Data": [
+        {
+          "ParentID": "34650",
+          "Name": "Tina Shelley",
+          "Email": "tinajoys@icloud.com",
+          "Phone": "9315054635",
+          "Phone2": "",
+          "MobilePhone": "9315054635",
+          "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+        }
+      ],
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "self_sponsor": {
+    "status": 200,
+    "json": {
+      "Data": [
+        {
+          "SponsorID": "34650",
+          "FirstName": null,
+          "LastName": null,
+          "Name": "Tina Shelley",
+          "Phone": "9315054635",
+          "Phone2": "",
+          "MobilePhone": "9315054635",
+          "Email": "tinajoys@icloud.com",
+          "CustomerImage": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650"
+        }
+      ],
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "self_enroller": {
+    "status": 200,
+    "json": {
+      "Data": {
+        "EnrollerID": "34650",
+        "FirstName": "",
+        "LastName": "",
+        "Name": "Tina Shelley",
+        "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34650",
+        "MobilePhone": "9315054635",
+        "DayPhone": "9315054635",
+        "EveningPhone": "",
+        "Email": "tinajoys@icloud.com"
+      },
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "cust_0": {
+    "status": 200,
+    "json": {
+      "ViewerUserId": 34652,
+      "ViewedUserId": 34652,
+      "Data": {
+        "FirstName": "Joshua",
+        "LastName": "HAYWOOD",
+        "Name": "Joshua HAYWOOD",
+        "Company": "",
+        "Email": "quantahealthllc@gmail.com",
+        "Phone": "(480) 408-6872",
+        "Phone2": "",
+        "MobilePhone": "(480) 408-6872",
+        "CustomerStatus": "Active",
+        "MainAddress1": "188 Front St Ste 116-235",
+        "MainAddress2": "",
+        "MainAddress3": "",
+        "MainState": "TN",
+        "MainCity": "Franklin",
+        "MainZip": "37064",
+        "MainCountry": "US",
+        "EnrollerName": "Tina Shelley",
+        "EnrollerCompany": "",
+        "EnrollerPhone": "9315054635",
+        "EnrollerEmail": "tinajoys@icloud.com",
+        "Webalias": "easympg",
+        "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34652",
+        "AboutMe": null,
+        "CustomerId": 34652,
+        "LanguageId": 0,
+        "HighestRank": "Silver",
+        "HighestRankId": "20",
+        "CurrentRank": "0",
+        "CurrentRankId": "0",
+        "CustomerTypeID": 1,
+        "CustomerTypeDescription": "Independent Sales Rep (ISR)",
+        "Type": "1",
+        "IsInDownline": true,
+        "BackOfficeID": "1E6EC",
+        "Username": "easympg",
+        "BirthDate": "1976-09-06T14:54:21",
+        "WebsiteFirstName": "Joshua",
+        "WebsiteLastName": "HAYWOOD",
+        "CompanyDomain": null,
+        "LanguageCode": "en",
+        "LegalFirstName": "Joshua",
+        "LegalLastName": "HAYWOOD",
+        "SponsorName": null,
+        "Ranks": [
+          {
+            "CustomerId": "34652",
+            "HighestRankId": "20",
+            "HighestRank": "Silver",
+            "HighestRankAchivedDate": "11/07/2024 07:31:22",
+            "BackRankId": "0",
+            "RankId": "0",
+            "Rank": "0",
+            "Score": "0",
+            "NextRankId": "0",
+            "PRankId": "0",
+            "LastRankId": "0",
+            "LastRank": "",
+            "LastCommissionRunDate": "08/12/2026 23:57:29",
+            "CurrentRank": "0"
+          }
+        ],
+        "RomanizedFirstName": null,
+        "RomanizedLastName": null,
+        "CreatedDate": "2022-12-29T19:54:22+00:00",
+        "CorporateCommunication": false,
+        "CorporateCommunicationText": false
+      },
+      "TeamLinkToken": "p33UYsWFerFtbaDeqSqlWMb1NMEpHjcLBGxKES66zyCxRR+wB6cSChKMkad/FMWCuTWMhZsebKlLjGKysMbKv4NuzQvY27Xbwsq6lQ56ipINsukIRQ/pQjXhv+A23vQzh1xO7RcJ2J1D4cgVxVzunicTm97yf53f11U+WC1J9mt4l1UesIQmgsrXPEJdhgDj",
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "cust_1": {
+    "status": 200,
+    "json": {
+      "Status": 1,
+      "ErrorDescription": "Object reference not set to an instance of an object.",
+      "Message": "Failed",
+      "ErrorTransactionId": null
+    }
+  },
+  "cust_2": {
+    "status": 200,
+    "json": {
+      "Status": 1,
+      "ErrorDescription": "Object reference not set to an instance of an object.",
+      "Message": "Failed",
+      "ErrorTransactionId": null
+    }
+  },
+  "cust_32": {
+    "status": 200,
+    "json": {
+      "Status": 1,
+      "ErrorDescription": "Object reference not set to an instance of an object.",
+      "Message": "Failed",
+      "ErrorTransactionId": null
+    }
+  },
+  "cust_34": {
+    "status": 200,
+    "json": {
+      "Status": 1,
+      "ErrorDescription": "Object reference not set to an instance of an object.",
+      "Message": "Failed",
+      "ErrorTransactionId": null
+    }
+  },
+  "cust_603": {
+    "status": 200,
+    "json": {
+      "Data": {
+        "FirstName": "Joshua",
+        "LastName": "HAYWOOD",
+        "Name": "Joshua HAYWOOD",
+        "Company": "",
+        "Email": "quantahealthllc@gmail.com",
+        "Phone": "(480) 408-6872",
+        "Phone2": "",
+        "MobilePhone": "(480) 408-6872",
+        "CustomerStatus": "Active",
+        "MainAddress1": "188 Front St Ste 116-235",
+        "MainAddress2": "",
+        "MainAddress3": "",
+        "MainState": "TN",
+        "MainCity": "Franklin",
+        "MainZip": "37064",
+        "MainCountry": "US",
+        "EnrollerName": "Tina Shelley",
+        "EnrollerCompany": "",
+        "EnrollerPhone": "9315054635",
+        "EnrollerEmail": "tinajoys@icloud.com",
+        "Webalias": "easympg",
+        "ImageUrl": "https://mpgxtreme.corpadmin.directscale.com/BackOffice/ProfileImage?id=34652",
+        "AboutMe": null,
+        "CustomerId": 34652,
+        "LanguageId": 0,
+        "HighestRank": "Silver",
+        "HighestRankId": "20",
+        "CurrentRank": "0",
+        "CurrentRankId": "0",
+        "CustomerTypeID": 1,
+        "CustomerTypeDescription": "Independent Sales Rep (ISR)",
+        "Type": "1",
+        "IsInDownline": true,
+        "BackOfficeID": "1E6EC",
+        "Username": "easympg",
+        "BirthDate": "1976-09-06T14:54:21",
+        "WebsiteFirstName": "Joshua",
+        "WebsiteLastName": "HAYWOOD",
+        "CompanyDomain": null,
+        "LanguageCode": "en",
+        "LegalFirstName": "Joshua",
+        "LegalLastName": "HAYWOOD",
+        "SponsorName": null,
+        "Ranks": [
+          {
+            "CustomerId": "34652",
+            "HighestRankId": "20",
+            "HighestRank": "Silver",
+            "HighestRankAchivedDate": "11/07/2024 07:31:22",
+            "BackRankId": "0",
+            "RankId": "0",
+            "Rank": "0",
+            "Score": "0",
+            "NextRankId": "0",
+            "PRankId": "0",
+            "LastRankId": "0",
+            "LastRank": "",
+            "LastCommissionRunDate": "08/12/2026 23:57:29",
+            "CurrentRank": "0"
+          }
+        ],
+        "RomanizedFirstName": null,
+        "RomanizedLastName": null,
+        "CreatedDate": "2022-12-29T19:54:22+00:00",
+        "CorporateCommunication": false,
+        "CorporateCommunicationText": false
+      },
+      "TeamLinkToken": "p33UYsWFerFtbaDeqSqlWMb1NMEpHjcLBGxKES66zyCxRR+wB6cSChKMkad/FMWCKnDDYxhVnxEfFq9XuS7PACHQr1mC5sxG/Q7a2zcqHRhSm7Rb6SloCgjKt9qp+xLeKJb0/zN53y+Mng31LfPpNeR9z6xgieC7cXZRoYCHpFAFcs68ElUqlvwLMX6XEfrn",
+      "ViewerUserId": 34652,
+      "ViewedUserId": 34652,
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "uplines": {
+    "34652": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "34657": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "34657",
+            "UplineID": "34652",
+            "FirstName": "Michael",
+            "LastName": "Haywood",
+            "Level": "1"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "34661": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "34657",
+            "UplineID": "34652",
+            "FirstName": "Michael",
+            "LastName": "Haywood",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "34661",
+            "UplineID": "34657",
+            "FirstName": "Gabriel",
+            "LastName": "Haywood",
+            "Level": "2"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "34675": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "34657",
+            "UplineID": "34652",
+            "FirstName": "Michael",
+            "LastName": "Haywood",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "34661",
+            "UplineID": "34657",
+            "FirstName": "Gabriel",
+            "LastName": "Haywood",
+            "Level": "2"
+          },
+          {
+            "CustomerId": "34675",
+            "UplineID": "34661",
+            "FirstName": "Rino",
+            "LastName": "Maeda",
+            "Level": "3"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "34679": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "34657",
+            "UplineID": "34652",
+            "FirstName": "Michael",
+            "LastName": "Haywood",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "34661",
+            "UplineID": "34657",
+            "FirstName": "Gabriel",
+            "LastName": "Haywood",
+            "Level": "2"
+          },
+          {
+            "CustomerId": "34675",
+            "UplineID": "34661",
+            "FirstName": "Rino",
+            "LastName": "Maeda",
+            "Level": "3"
+          },
+          {
+            "CustomerId": "34679",
+            "UplineID": "34675",
+            "FirstName": "Zechariah",
+            "LastName": "Haywood",
+            "Level": "4"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "35266": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "35266",
+            "UplineID": "34652",
+            "FirstName": "james",
+            "LastName": "ellsworth",
+            "Level": "1"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "56807": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "35266",
+            "UplineID": "34652",
+            "FirstName": "james",
+            "LastName": "ellsworth",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "56807",
+            "UplineID": "35266",
+            "FirstName": "Trisha",
+            "LastName": "Haywood",
+            "Level": "2"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "60955": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "35266",
+            "UplineID": "34652",
+            "FirstName": "james",
+            "LastName": "ellsworth",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "56807",
+            "UplineID": "35266",
+            "FirstName": "Trisha",
+            "LastName": "Haywood",
+            "Level": "2"
+          },
+          {
+            "CustomerId": "60955",
+            "UplineID": "56807",
+            "FirstName": "Monika",
+            "LastName": "MacDonald",
+            "Level": "3"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "81757": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "34657",
+            "UplineID": "34652",
+            "FirstName": "Michael",
+            "LastName": "Haywood",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "34661",
+            "UplineID": "34657",
+            "FirstName": "Gabriel",
+            "LastName": "Haywood",
+            "Level": "2"
+          },
+          {
+            "CustomerId": "81757",
+            "UplineID": "34661",
+            "FirstName": "Isabel",
+            "LastName": "Campbell",
+            "Level": "3"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "83354": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "34657",
+            "UplineID": "34652",
+            "FirstName": "Michael",
+            "LastName": "Haywood",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "34661",
+            "UplineID": "34657",
+            "FirstName": "Gabriel",
+            "LastName": "Haywood",
+            "Level": "2"
+          },
+          {
+            "CustomerId": "34675",
+            "UplineID": "34661",
+            "FirstName": "Rino",
+            "LastName": "Maeda",
+            "Level": "3"
+          },
+          {
+            "CustomerId": "34679",
+            "UplineID": "34675",
+            "FirstName": "Zechariah",
+            "LastName": "Haywood",
+            "Level": "4"
+          },
+          {
+            "CustomerId": "83354",
+            "UplineID": "34679",
+            "FirstName": "Michael",
+            "LastName": "Ruzick",
+            "Level": "5"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "111668": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "35266",
+            "UplineID": "34652",
+            "FirstName": "james",
+            "LastName": "ellsworth",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "56807",
+            "UplineID": "35266",
+            "FirstName": "Trisha",
+            "LastName": "Haywood",
+            "Level": "2"
+          },
+          {
+            "CustomerId": "60955",
+            "UplineID": "56807",
+            "FirstName": "Monika",
+            "LastName": "MacDonald",
+            "Level": "3"
+          },
+          {
+            "CustomerId": "111668",
+            "UplineID": "60955",
+            "FirstName": "LAURIE",
+            "LastName": "Anderson",
+            "Level": "4"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    },
+    "119144": {
+      "status": 200,
+      "json": {
+        "Data": [
+          {
+            "CustomerId": "34652",
+            "UplineID": "34650",
+            "FirstName": "Joshua",
+            "LastName": "HAYWOOD",
+            "Level": "0"
+          },
+          {
+            "CustomerId": "35266",
+            "UplineID": "34652",
+            "FirstName": "james",
+            "LastName": "ellsworth",
+            "Level": "1"
+          },
+          {
+            "CustomerId": "56807",
+            "UplineID": "35266",
+            "FirstName": "Trisha",
+            "LastName": "Haywood",
+            "Level": "2"
+          },
+          {
+            "CustomerId": "60955",
+            "UplineID": "56807",
+            "FirstName": "Monika",
+            "LastName": "MacDonald",
+            "Level": "3"
+          },
+          {
+            "CustomerId": "111668",
+            "UplineID": "60955",
+            "FirstName": "LAURIE",
+            "LastName": "Anderson",
+            "Level": "4"
+          },
+          {
+            "CustomerId": "119144",
+            "UplineID": "111668",
+            "FirstName": "DEAN",
+            "LastName": "ANDERSON",
+            "Level": "5"
+          }
+        ],
+        "Status": 0,
+        "ErrorDescription": "",
+        "Message": "Success",
+        "ErrorTransactionId": null
+      }
+    }
+  },
+  "weak_leg_payments": [
+    {
+      "period": "Weekly May 29 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "75389",
+      "FromCustomerName": "April Joy Burton Hooker",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "422752",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly May 15 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "111668",
+      "FromCustomerName": "LAURIE Anderson",
+      "CustomerType": "Independent Sales Rep (ISR)",
+      "OrderId": "403448",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly May 01 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "75389",
+      "FromCustomerName": "April Joy Burton Hooker",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "381290",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly April 10 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "60946",
+      "FromCustomerName": "Monika MacDonald",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "358315",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly March 27 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "75389",
+      "FromCustomerName": "April Joy Burton Hooker",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "341772",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly March 13 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "60946",
+      "FromCustomerName": "Monika MacDonald",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "323680",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly February 27 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "75389",
+      "FromCustomerName": "April Joy Burton Hooker",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "313114",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "15",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly February 13 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "60946",
+      "FromCustomerName": "Monika MacDonald",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "298928",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "15",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly January 30 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "75389",
+      "FromCustomerName": "April Joy Burton Hooker",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "288311",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "15",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly January 16 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "34652",
+      "FromCustomerName": "Joshua HAYWOOD",
+      "CustomerType": "Independent Sales Rep (ISR)",
+      "OrderId": "231629",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "7.5",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "50"
+    },
+    {
+      "period": "Weekly January 16 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "56807",
+      "FromCustomerName": "Trisha Haywood",
+      "CustomerType": "Independent Sales Rep (ISR)",
+      "OrderId": "280625",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "7.5",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "50"
+    },
+    {
+      "period": "Weekly January 09 2025",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "60946",
+      "FromCustomerName": "Monika MacDonald",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "275403",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly December 26 2024",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "75389",
+      "FromCustomerName": "April Joy Burton Hooker",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "265081",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly December 12 2024",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "60946",
+      "FromCustomerName": "Monika MacDonald",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "253537",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly November 28 2024",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "75389",
+      "FromCustomerName": "April Joy Burton Hooker",
+      "CustomerType": "Preferred Customer",
+      "OrderId": "238747",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "15",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly November 07 2024",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "34652",
+      "FromCustomerName": "Joshua HAYWOOD",
+      "CustomerType": "Independent Sales Rep (ISR)",
+      "OrderId": "203575",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "7.5",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "50"
+    },
+    {
+      "period": "Weekly November 07 2024",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "56807",
+      "FromCustomerName": "Trisha Haywood",
+      "CustomerType": "Independent Sales Rep (ISR)",
+      "OrderId": "220156",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "15",
+      "CommissionAmount": "7.5",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "50"
+    },
+    {
+      "period": "Weekly October 03 2024",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "60955",
+      "FromCustomerName": "Monika MacDonald",
+      "CustomerType": "Independent Sales Rep (ISR)",
+      "OrderId": "186340",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    },
+    {
+      "period": "Weekly September 26 2024",
+      "CustomerId": "34652",
+      "BonusId": "",
+      "FromCustomerId": "34652",
+      "FromCustomerName": "Joshua HAYWOOD",
+      "CustomerType": "Independent Sales Rep (ISR)",
+      "OrderId": "170588",
+      "Other0": "",
+      "Other1": "",
+      "Other2": "",
+      "Other3": "",
+      "SourceAmount": null,
+      "Percentage": "10",
+      "CommissionAmount": "10",
+      "Level": null,
+      "PaidLevel": null,
+      "Description": "Cycle Pay Weak Leg Volume Payment",
+      "Volume": "100"
+    }
+  ],
+  "reports": {
+    "status": 200,
+    "json": {
+      "Data": [],
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "reportFields": {
+    "status": 200,
+    "json": {
+      "Data": {
+        "Report": null
+      },
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  },
+  "reportFields32": {
+    "status": 200,
+    "json": {
+      "Data": {
+        "Report": null
+      },
+      "Status": 0,
+      "ErrorDescription": "",
+      "Message": "Success",
+      "ErrorTransactionId": null
+    }
+  }
+}

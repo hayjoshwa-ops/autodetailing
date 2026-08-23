@@ -1,0 +1,12 @@
+{
+  "status": 200,
+  "json": {
+    "Data": {
+      "Report": null
+    },
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

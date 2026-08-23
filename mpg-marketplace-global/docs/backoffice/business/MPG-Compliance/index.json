@@ -1,0 +1,24 @@
+{
+  "Id": 10413,
+  "Name": "MPG Compliance",
+  "SubCategories": [
+    {
+      "Id": 14344,
+      "Name": "Guidelines for Using the Internet to Promote MPG",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "f848e578-d602-4ca4-972c-d467c5e55be7",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "Guidelines for Using the Internet to Promote MPG",
+          "Url": "https://cdn.raveretailer.com/4450703AD7/2024/09/GSR_66d72d34028293394951725381444.pdf"
+        }
+      ]
+    }
+  ]
+}

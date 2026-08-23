@@ -1,0 +1,72 @@
+{
+  "Id": 8742,
+  "Name": "PDFs & Marketing Tools",
+  "SubCategories": [
+    {
+      "Id": 14226,
+      "Name": "Quick Guide Compensation Plan",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "WebLink",
+          "Description": "Compensation Plan Overview PDF",
+          "EmbedCode": null,
+          "FileExtension": "URL",
+          "Id": "f8b33c8c-81eb-48c3-9d8c-ade7e6b2ca90",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "Quick Guide Compensation Plan",
+          "Url": "https://gemsite.net/TG6LQXcysy0"
+        }
+      ]
+    },
+    {
+      "Id": 14233,
+      "Name": "Core Java Xperience Sampling Tools",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "1 Page Approved Flyer",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "81affc67-d76f-43ef-8139-6c9c8d35764b",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "Core Java Xperience Flyer",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/f68f8004-e9e4-4a99-9470-b5f27a96bd5a/Print_COREJAVA_FLYER_4.4.24.pdf"
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "CJX Training Slides",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "8e844849-8e97-41b0-a24c-f5fd58a32784",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "CJX Training Slides",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/51659be7-4f0f-43bd-9bfd-f02b5b1ad5e5/CJX compressed .pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14209,
+      "Name": "Marketplace Auto-ship Product Options PDF",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "4ab0cb93-8b02-41bd-87ae-57741b9c2014",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "Autoship Product Options PDF",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/7041bb8f-5e58-4a6a-bb79-4045c86097b7/MPGXtreme ISR Autoship Flyer 2-29-24.pdf"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+.looking-page {
+  animation: fadeUp 0.55s ease both;
+}
+
+.looking-hero {
+  padding: 1.5rem 0 0.5rem;
+  max-width: 42rem;
+}
+
+.looking-store {
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+}
+
+.looking-store a {
+  color: var(--accent-hot);
+}
+
+.looking-stats {
+  display: flex;
+  gap: 1.75rem;
+  margin-top: 1.25rem;
+}
+
+.looking-stat-value {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+  color: var(--accent-hot);
+}
+
+.looking-stat-label {
+  font-size: 0.85rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hunt-lanes {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.hunt-lane {
+  border-top: 2px solid var(--line);
+  padding: 0.85rem 0 0.35rem;
+}
+
+.hunt-lane h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.hunt-lane > p {
+  margin: 0.4rem 0 0.75rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.hunt-queries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.hunt-queries li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid rgba(77, 184, 255, 0.08);
+}
+
+.hunt-query-label {
+  font-weight: 600;
+}
+
+.hunt-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.hunt-links a {
+  color: var(--accent);
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.hunt-links a:hover {
+  color: var(--accent-hot);
+}
+
+.script-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.script-grid blockquote {
+  margin: 0;
+  padding: 0.85rem 0 0.25rem;
+  border-top: 2px solid var(--line);
+}
+
+.script-grid strong {
+  font-family: var(--font-display);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+.script-grid p {
+  margin: 0.5rem 0 0;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+.looking-form {
+  margin-bottom: 1.25rem;
+}
+
+.looking-form-grid {
+  margin-top: 0.75rem;
+}
+
+.lead-query {
+  margin-top: 0.2rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.looking-page select {
+  background: var(--bg-lift);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  padding: 0.35rem 0.45rem;
+  max-width: 9.5rem;
+}
+
+@media (min-width: 900px) {
+  .hunt-lanes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .script-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

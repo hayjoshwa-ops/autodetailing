@@ -1,0 +1,21 @@
+{
+  "status": 200,
+  "json": {
+    "Data": [
+      {
+        "TreeEntityId": 32,
+        "Name": "Enroller Tree",
+        "SqlString": "Enrollment"
+      },
+      {
+        "TreeEntityId": 34,
+        "Name": "Binary Downline",
+        "SqlString": "Binary"
+      }
+    ],
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

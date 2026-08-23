@@ -1,0 +1,16 @@
+{
+  "status": 200,
+  "json": {
+    "Data": [
+      {
+        "Id": "603",
+        "Name": "Personal Enrollment Tree",
+        "Type": "Enrollment"
+      }
+    ],
+    "Status": 0,
+    "ErrorDescription": "",
+    "Message": "Success",
+    "ErrorTransactionId": null
+  }
+}

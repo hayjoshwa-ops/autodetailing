@@ -1,0 +1,25 @@
+{
+  "source": "Visual Tree (Binary) — ISR screenshot",
+  "pulled": "2026-08-22",
+  "account": "easympg",
+  "note": "Binary plan: leg volume includes downline/spillover under each side, not only personal enrollments.",
+  "left": {
+    "rolloverQV": 100,
+    "totalMonthlyQVTowardRank": 100,
+    "newWeeklyCV": 0,
+    "totalCVIncludingRollover": 0,
+    "isrCount": 5
+  },
+  "right": {
+    "rolloverQV": 504548,
+    "totalMonthlyQVTowardRank": 518153,
+    "newWeeklyCV": 800,
+    "totalCVIncludingRollover": 800,
+    "isrCount": 601
+  },
+  "interpretation": {
+    "strongLeg": "right",
+    "weakLeg": "left",
+    "cyclePayImplication": "Team commissions pay on weak-leg volume; right-side QV is largely unmatched until left grows."
+  }
+}

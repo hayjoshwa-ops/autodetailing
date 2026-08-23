@@ -1,0 +1,300 @@
+{
+  "Id": 10478,
+  "Name": "Product Resources",
+  "SubCategories": [
+    {
+      "Id": 14578,
+      "Name": "Core Immunity",
+      "Resources": [
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "CORE Immunity\u00ae delivers comprehensive immune support with a powerful blend of vitamins, minerals, antioxidants, and plant-based compounds designed to help support immune health, respiratory wellness, and overall vitality.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "b0ee4173-f896-4892-8c5d-f3652da0cc6f",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - Core Immunity Brochure",
+          "Url": null
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "CORE Immunity\u00ae delivers comprehensive immune support with a powerful blend of vitamins, minerals, antioxidants, and plant-based compounds designed to help support immune health, respiratory wellness, and overall vitality.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "19ddcd24-47b4-4eb7-a7a7-db65581538d3",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - Core Immunity Presentation",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/e02a7a51-b29e-4b3e-bb82-323f7bc8f9ea/CORE Immunity - Presentation.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14579,
+      "Name": "Emulin5",
+      "Resources": [
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "Emulin5\u00ae combines five targeted ingredients to help support healthy blood sugar levels, metabolic health, immune function, and a healthy inflammatory response. With antioxidants, probiotics, and plant-based compounds working together, Emulin5\u00ae helps your body naturally handle sugars and carbs while supporting overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "e4285b7c-0dcd-4abc-aa61-37356bdf38d4",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "AU NZ - Emulin5 Brochure",
+          "Url": null
+        },
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "Emulin5\u00ae combines five targeted ingredients to help support healthy blood sugar levels, metabolic health, immune function, and a healthy inflammatory response. With antioxidants, probiotics, and plant-based compounds working together, Emulin5\u00ae helps your body naturally handle sugars and carbs while supporting overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "a2ac224c-be8b-46d7-9b16-45e42a34c261",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "AU NZ - Emulin5 Presentation",
+          "Url": null
+        },
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "Emulin5\u00ae combines five targeted ingredients to help support healthy blood sugar levels, metabolic health, immune function, and a healthy inflammatory response. With antioxidants, probiotics, and plant-based compounds working together, Emulin5\u00ae helps your body naturally handle sugars and carbs while supporting overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "04b64d19-f525-4368-bbac-56188ef90528",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "SG - Emulin5 Brochure",
+          "Url": null
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "Emulin5\u00ae combines five targeted ingredients to help support healthy blood sugar levels, metabolic health, immune function, and a healthy inflammatory response. With antioxidants, probiotics, and plant-based compounds working together, Emulin5\u00ae helps your body naturally handle sugars and carbs while supporting overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "5d5e3bcb-2f8d-4a8a-bd57-c556d2b19046",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - Emulin5 Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/78dbb5e3-efc6-4f1f-ac26-44089f3d37eb/emulin5 Info Flyer 8x10.5.pdf"
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "Emulin5\u00ae combines five targeted ingredients to help support healthy blood sugar levels, metabolic health, immune function, and a healthy inflammatory response. With antioxidants, probiotics, and plant-based compounds working together, Emulin5\u00ae helps your body naturally handle sugars and carbs while supporting overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "1fed72cb-0c3b-46ac-b2b2-4c7b6ab6a2d6",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - Emulin5 Presentation",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/33539a26-24e1-4f05-bbac-4987cdbd9107/emulin5 US Presentation.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14580,
+      "Name": "NZ Fulvic",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "NZ Fulvic\u2122 harnesses the power of naturally occurring fulvic acid to support nutrient absorption, digestive health, healthy detoxification processes, and everyday vitality. Sourced from New Zealand and formulated for optimal bioavailability, NZ Fulvic\u2122 helps support your body's ability to absorb nutrients, maintain gut health, and promote overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "0a6426c7-6289-4c29-b0b9-db62dce85078",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - NZ Fulvic Liquid Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/19b9d60d-81be-4aeb-ae54-473eb503c929/NZ Fulvic US 8x10 Liquid FINAL.pdf"
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "NZ Fulvic\u2122 harnesses the power of naturally occurring fulvic acid to support nutrient absorption, digestive health, healthy detoxification processes, and everyday vitality. Sourced from New Zealand and formulated for optimal bioavailability, NZ Fulvic\u2122 helps support your body's ability to absorb nutrients, maintain gut health, and promote overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "7db00f6b-d3dc-413e-9b87-7673e85818e5",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - NZ Fulvic Powder Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/6098b0bf-e4d7-4b8f-b9f9-5592ba02481b/NZ Fulvic_US_8x10_Powder_FINAL.pdf"
+        },
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "NZ Fulvic\u2122 harnesses the power of naturally occurring fulvic acid to support nutrient absorption, digestive health, healthy detoxification processes, and everyday vitality. Sourced from New Zealand and formulated for optimal bioavailability, NZ Fulvic\u2122 helps support your body's ability to absorb nutrients, maintain gut health, and promote overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "56762e7a-cdf1-4f9f-a68a-f27a46e14adf",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "SG - NZ Fulvic Liquid Brochure",
+          "Url": null
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "NZ Fulvic\u2122 harnesses the power of naturally occurring fulvic acid to support nutrient absorption, digestive health, healthy detoxification processes, and everyday vitality. Sourced from New Zealand and formulated for optimal bioavailability, NZ Fulvic\u2122 helps support your body's ability to absorb nutrients, maintain gut health, and promote overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "50ed460f-5c7b-4257-a777-356133e73f3d",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "ZA - NZ Fulvic Liquid Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/cf948513-028d-4047-bb13-22f584df4744/NZ Fulvic 8x10 - S. Africa.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14581,
+      "Name": "pHit",
+      "Resources": [
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "pHit\u00ae combina bot\u00e1nicos poderosos, antioxidantes y cafe\u00edna de origen natural para ayudar a apoyar un metabolismo saludable, energ\u00eda y metas de control de peso. Formulado con Guaran\u00e1, Extracto de T\u00e9 Verde, Sa\u00faco, Ar\u00e1ndano Europeo y Extracto de Semilla de Uva, pHit\u00ae ayuda a impulsar tu estilo de vida activo mientras apoya el bienestar general y la salud metab\u00f3lica.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "c4d2de27-dc9c-452d-84a5-921bb88f9e57",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "MX - pHit Folleto",
+          "Url": null
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "pHit\u00ae combines powerful botanicals, antioxidants, and naturally occurring caffeine to help support healthy metabolism, energy, and weight-management goals. Formulated with Guarana, Green Tea Extract, Elderberry, Bilberry, and Grape Seed Extract, pHit\u00ae helps fuel your active lifestyle while supporting overall wellness and metabolic health.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "e410bdec-0807-4009-8c7f-4720c7e7c195",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - pHit Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/883c262e-3d34-4e52-9741-ed23434ec12d/pHit InfoFlyer 8x10.5.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14582,
+      "Name": "pHix",
+      "Resources": [
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "pHix\u00ae combina Extracto de L\u00fapulo Madurado cl\u00ednicamente estudiado en una porci\u00f3n diaria simple dise\u00f1ada para apoyar un metabolismo de grasa saludable, funci\u00f3n cognitiva, estado de \u00e1nimo y sue\u00f1o reparador. Agr\u00e9galo a tu bebida favorita y disfruta de un respaldo respaldado por la ciencia para tus metas de bienestar.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "78fcd74a-189c-44db-b730-f47ee1ec0ee4",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "MX - pHix Folleto",
+          "Url": null
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "pHix\u00ae combines clinically studied Matured Hop Extract in a simple daily serving designed to support healthy fat metabolism, cognitive function, mood, and restful sleep. Add it to your favorite beverage and enjoy science-backed support for your wellness goals.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "313d2183-3ba4-44f2-a828-c21d74b68ce8",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - pHix Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/999e1727-b2de-4cda-9010-32829246caef/pHix 8x10 Flyer.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14583,
+      "Name": "Pro-Active Greens",
+      "Resources": [
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "Pro-Active Greens\u00ae combina m\u00e1s de 40 superalimentos, probi\u00f3ticos y enzimas digestivas en una deliciosa porci\u00f3n diaria. Esta f\u00f3rmula densa en nutrientes ayuda a apoyar la energ\u00eda, la digesti\u00f3n, la salud inmunol\u00f3gica y el bienestar general, mientras proporciona un poderoso impulso de nutrici\u00f3n de alimentos integrales.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "0dba061b-dc4b-4ef4-b5c2-677d4630db01",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "MX - ProActive Greens Folleto",
+          "Url": null
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "Pro-Active Greens\u00ae combines over 40 superfoods, probiotics, and digestive enzymes in one delicious daily serving. This nutrient-dense formula helps support energy, digestion, immune health, and overall wellness while providing a powerful boost of whole-food nutrition.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "88277539-8ab3-4239-8511-fe7c017a0ac0",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - ProActive Greens Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/6a9f75e9-7518-4dec-b78b-bff46b68a1ca/US_ProActiveGreens.pdf"
+        }
+      ]
+    },
+    {
+      "Id": 14584,
+      "Name": "VeraCell",
+      "Resources": [
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "VeraCell\u2122 is a daily gut-immune support formula featuring five targeted compounds that help nourish beneficial gut bacteria, support gut barrier integrity, and promote healthy immune function. Designed to help your body defend, repair, and renew, VeraCell\u2122 supports long-term wellness, resilience, and healthy aging.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "32cb69a8-2450-4495-a10e-91515b97b379",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - VeraCell Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/517c94d2-e90b-4c04-93d4-6dc70f96a262/VeraCell Main Brochure.pdf"
+        },
+        {
+          "ActionType": "Download",
+          "Category": "Other",
+          "Description": "Discover the science behind VeraCell\u2122 with a detailed look at its five targeted ingredients. Learn how Acemannan, Arabinogalactan, Acacia Fiber, Fucoidan, and N-Acetyl-D-Glucosamine work together to support gut health, immune function, and overall wellness.",
+          "EmbedCode": null,
+          "FileExtension": "",
+          "Id": "85756aa0-ada1-4117-b68d-cecc6a0454ff",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - VeraCell What's In It",
+          "Url": null
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "Get the most from your VeraCell\u2122 routine with simple usage guidelines, mixing tips, and answers to common questions. This guide explains how consistent daily use helps support your gut-immune foundation and long-term wellness goals.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "744407d5-b573-4ec1-a0fd-0ac6305189f9",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - VeraCell How To Take Brochure",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/5dcc8cd6-4969-4106-a2a1-c8cebeed4acf/VeraCell How to Take 8x10 FINAL.pdf"
+        },
+        {
+          "ActionType": "View",
+          "Category": "Pdf",
+          "Description": "Follow the 90-day VeraCell\u2122 journey and explore how its targeted ingredients support your body's gut-immune foundation over time. This educational guide outlines the biological processes associated with daily prebiotic and nutritional support from Defend to Repair to Renew.",
+          "EmbedCode": null,
+          "FileExtension": "PDF",
+          "Id": "e6707a86-4b08-4243-bc59-44aea0c863c4",
+          "Message": "",
+          "PreviewUrl": null,
+          "Title": "US - VeraCell Journey To Health",
+          "Url": "//cloudspark.directscale.com/mpgxtreme/resources/169a0a74-874a-4388-8fc0-4c3efc5a35b6/VeraCell Journey to Health FINAL.pdf"
+        }
+      ]
+    }
+  ]
+}
