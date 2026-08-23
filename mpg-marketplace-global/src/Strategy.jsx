@@ -79,7 +79,7 @@ const TRENDS = [
   },
 ]
 
-export default function Strategy({ onOpenAnalyst }) {
+export default function Strategy({ onOpenAnalyst, onOpenLooking }) {
   return (
     <div className="strategy-page">
       <header className="strategy-hero">
@@ -94,6 +94,9 @@ export default function Strategy({ onOpenAnalyst }) {
           <a className="btn btn-primary" href="#priorities">
             Product priorities
           </a>
+          <button type="button" className="btn btn-ghost" onClick={onOpenLooking}>
+            Find people looking
+          </button>
           <button type="button" className="btn btn-ghost" onClick={onOpenAnalyst}>
             Open MPG Analyst
           </button>

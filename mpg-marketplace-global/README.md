@@ -8,8 +8,8 @@ This project is intentionally separate from Haywood & Sons auto detailing.
 
 | Path | Purpose |
 |------|---------|
-| `src/` | Strategy hub + MPG Analyst (X-Caps fill-up log) |
-| `docs/strategy/` | Product + trend build playbook |
+| `src/` | Strategy hub + Looking (inbound hunt) + MPG Analyst |
+| `docs/strategy/` | Build playbook, Ronnie briefing, people-looking map |
 | `docs/public/` | Public company PDFs |
 | `docs/backoffice/category-10478/` | Product Resources brochures |
 | `docs/backoffice/business/` | Compensation, compliance, X-Caps technical docs |

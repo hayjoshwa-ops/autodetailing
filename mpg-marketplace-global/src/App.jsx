@@ -1,5 +1,6 @@
 import { useEffect, useId, useState } from 'react'
 import './App.css'
+import Looking from './Looking.jsx'
 import Strategy from './Strategy.jsx'
 import {
   analyzeFillUps,
@@ -185,7 +186,7 @@ export default function App() {
           }}
         >
           <span className="brand-name">MarketPlace Global</span>
-          <span className="brand-sub">ISR Tools · Strategy + MPG Analyst</span>
+          <span className="brand-sub">ISR Tools · Strategy · Looking · MPG</span>
         </a>
         <nav className="top-nav" aria-label="Primary">
           <button
@@ -197,6 +198,13 @@ export default function App() {
           </button>
           <button
             type="button"
+            className={`nav-link ${view === 'looking' ? 'active' : ''}`}
+            onClick={() => setView('looking')}
+          >
+            Looking
+          </button>
+          <button
+            type="button"
             className={`nav-link ${view === 'analyst' ? 'active' : ''}`}
             onClick={() => setView('analyst')}
           >
@@ -205,7 +213,14 @@ export default function App() {
         </nav>
       </header>
 
-      {view === 'strategy' ? <Strategy onOpenAnalyst={() => setView('analyst')} /> : null}
+      {view === 'strategy' ? (
+        <Strategy
+          onOpenAnalyst={() => setView('analyst')}
+          onOpenLooking={() => setView('looking')}
+        />
+      ) : null}
+
+      {view === 'looking' ? <Looking /> : null}
 
       {view === 'analyst' ? (
         <>
